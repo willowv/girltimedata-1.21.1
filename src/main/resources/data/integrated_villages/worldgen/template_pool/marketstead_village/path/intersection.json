@@ -5,17 +5,10 @@
     {
       "weight": 1000,
       "element": {
+        "element_type": "minecraft:single_pool_element",
         "location": "integrated_villages:marketstead_village/path/marketstead_village_intersection1",
         "processors": "integrated_villages:marketstead_village_processor",
-        "projection": "rigid",
-        "enhanced_terrain_adaptation": {
-          "type": "integrated_api:custom",
-          "carves": true,
-          "beards": true,
-          "kernel_size": 16,
-          "kernel_distance": 15
-        },
-        "element_type": "integrated_api:integrated_api_single_pool_element"
+        "projection": "rigid"
       }
     },
     {

@@ -55,17 +55,10 @@
     {
       "weight": 1000,
       "element": {
+        "element_type": "minecraft:single_pool_element",
         "location": "integrated_villages:tavern_village/well/tavern_village_waystone",
         "processors": "integrated_villages:tavern_village_processor",
-        "projection": "rigid",
-        "enhanced_terrain_adaptation": {
-          "type": "integrated_api:custom",
-          "carves": true,
-          "beards": true,
-          "kernel_size": 20,
-          "kernel_distance": 20
-        },
-        "element_type": "integrated_api:integrated_api_single_pool_element"
+        "projection": "rigid"
       }
     }
   ]
