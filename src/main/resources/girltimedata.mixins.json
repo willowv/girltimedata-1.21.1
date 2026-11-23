@@ -4,7 +4,8 @@
   "package": "dev.willowv.girltimedata.mixin",
   "compatibilityLevel": "JAVA_21",
   "mixins": [
-    "ZombieHorseLoadFixMixin"
+    "ZombieHorseLoadFixMixin",
+    "MapItemNoBlockingChunkLoadMixin"
   ],
   "injectors": {
     "defaultRequire": 1
