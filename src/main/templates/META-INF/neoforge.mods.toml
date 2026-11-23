@@ -5,7 +5,7 @@
 # Find more information on toml format here:  https://github.com/toml-lang/toml
 
 # The name of the mod loader type to load - for regular FML @Mod mods it should be javafml
-modLoader="lowcodefml" #mandatory
+modLoader="javafml" #mandatory
 
 # A version range to match for said mod loader - for regular FML @Mod it will be the FML version. This is currently 2.
 loaderVersion="${loader_version_range}" #mandatory
@@ -71,6 +71,13 @@ config="${mod_id}.mixins.json"
     ordering="NONE"
     side="BOTH"
 
+[[dependencies."${mod_id}"]]
+modId="asynclocator"
+type="required"
+reason="Starter village map advancement locates its village off the server thread via Async Locator Refined."
+versionRange="[1.6.0,)"
+ordering="NONE"
+side="BOTH"
 [[dependencies."${mod_id}"]]
 modId="villagerconfig"
 type="required"

@@ -44,10 +44,5 @@
         ]
       }
     }
-  },
-  "rewards": {
-    "loot": [
-      "girltime:starter_village_map"
-    ]
   }
 }

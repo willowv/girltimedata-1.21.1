@@ -163,6 +163,9 @@ dependencies {
     implementation "maven.modrinth:qnQsVE2z:pMjjsBGF" // Quark 4.1-488 (optional for Integrated Villages; needed for Minka village)
     implementation "maven.modrinth:MVARlG2f:9GjNW2Gf" // Zeta 1.1-40 (required by Quark)
 
+    // Starter village map: async structure locate (girltime:starter_village_map advancement)
+    implementation "maven.modrinth:async-locator-refined:zHBIpxJZ" // Async Locator Refined 1.21.1-1.6.0 NeoForge
+
     compileOnly "top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1:api"
     runtimeOnly "top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1"
 
