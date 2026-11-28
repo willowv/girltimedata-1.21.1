@@ -5,7 +5,9 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "ZombieHorseLoadFixMixin",
-    "MapItemNoBlockingChunkLoadMixin"
+    "MapItemNoBlockingChunkLoadMixin",
+    "CreateSeatBlockMixin",
+    "VillagerCreateSeatMixin",
   ],
   "injectors": {
     "defaultRequire": 1
