@@ -8,6 +8,10 @@
     "MapItemNoBlockingChunkLoadMixin",
     "CreateSeatBlockMixin",
     "VillagerCreateSeatMixin",
+    "PoiManagerExemptionMixin",
+    "StarterRingPositionsMixin",
+    "StarterRingGeneratorMixin",
+    "BiomeFacingStructureAccessor"
   ],
   "injectors": {
     "defaultRequire": 1

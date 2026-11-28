@@ -1,5 +1,7 @@
 package dev.willowv.girltimedata;
 
+import dev.willowv.girltimedata.poi.DecorativePoi;
+import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 
 /**
@@ -10,6 +12,8 @@ import net.neoforged.fml.common.Mod;
 public final class GirlTimeData {
     public static final String MOD_ID = "girltimedata";
 
-    public GirlTimeData() {
+    public GirlTimeData(IEventBus modBus) {
+        // Registers the girltimedata:decorative_poi structure processor type.
+        DecorativePoi.PROCESSORS.register(modBus);
     }
 }
