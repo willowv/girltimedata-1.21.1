@@ -140,6 +140,8 @@ dependencies {
     localRuntime "maven.modrinth:HXF82T3G:BtZKRp69" // Biomes O' Plenty 21.1.0.14
     localRuntime "maven.modrinth:kkmrDlKT:6e8GCrLb" // TerraBlender 4.1.0.8 (required by BoP)
     localRuntime "maven.modrinth:s3dmwKy5:S2TfWrZR" // GlitchCore 2.1.0.2 (required by BoP)
+    // Dev-only: ModernFix (perf.cache_strongholds caches ring spots and rejects chunks outside a ring band); tests StarterRingPositionsMixin against it
+    localRuntime "maven.modrinth:nmDcB62a:ZDZENbHH" // ModernFix 5.27.27+mc1.21.1 NeoForge
 
     implementation "maven.modrinth:OClpEDe3:GqDtZulf" // VillagerConfig
     implementation "maven.modrinth:EYmZwl2a:wR7V2jPj" // More nuggets
@@ -197,6 +199,32 @@ var generateModMetadata = tasks.register("generateModMetadata", ProcessResources
 sourceSets.main.resources.srcDir generateModMetadata
 // To avoid having to run "generateModMetadata" manually, make it run on every project reload
 neoForge.ideSyncTask generateModMetadata
+
+// Starter villages (girltime:starter/<name>) are generated from girltimedata's Integrated Villages structure
+// overrides, so both stay in sync; only the structure sets differ. The starter airship is hand-written.
+def starterVillages = ['cabin_village', 'clockwork_village', 'kutcha_village', 'marketstead_village',
+                       'mediterranean_village', 'minka_village', 'mossy_mounds', 'oasis_village',
+                       'pirate_village', 'sunken_village', 'tavern_village']
+var generateStarterVillages = tasks.register("generateStarterVillages", Sync) {
+    inputs.property 'starterVillages', starterVillages
+    includeEmptyDirs = false
+    // Structures: integrated_villages:[quark/]<name> -> girltime:starter/<name>
+    from("src/main/resources/data/integrated_villages/worldgen/structure") {
+        include starterVillages.collect { it == 'minka_village' ? "quark/${it}.json" : "${it}.json" }
+        eachFile { path = "data/girltime/worldgen/structure/starter/${name}" }
+    }
+    // Spawn counts: retarget the IV file at the starter structure; piece names stay the same.
+    from("src/main/resources/data/girltime/integrated_pieces_spawn_counts/iv") {
+        include starterVillages.collect { "${it}.json" }
+        eachFile { path = "data/girltime/integrated_pieces_spawn_counts/starter/${name}" }
+        filter { String line ->
+            line.replaceAll(/("target_structure"\s*:\s*")integrated_villages:(?:quark\/)?/, '$1girltime:starter/')
+        }
+    }
+    into "build/generated/sources/starterVillages"
+}
+sourceSets.main.resources.srcDir generateStarterVillages
+neoForge.ideSyncTask generateStarterVillages
 
 // Example configuration to allow publishing using the maven-publish plugin
 publishing {

@@ -1,0 +1,33 @@
+{
+  "name": "integrated_villages:mossy_mounds/house",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mossy_mounds/house/mossy_mounds_basichouse1",
+        "processors": "integrated_villages:mossy_mounds_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mossy_mounds/house/mossy_mounds_basichouse2",
+        "processors": "integrated_villages:mossy_mounds_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mossy_mounds/house/mossy_mounds_cartographer",
+        "processors": "integrated_villages:mossy_mounds_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

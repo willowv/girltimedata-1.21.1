@@ -1,0 +1,42 @@
+{
+  "name": "integrated_villages:mediterranean_village/cathedral",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mediterranean_village/house/mediterranean_village_butcher",
+        "processors": "integrated_villages:mediterranean_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mediterranean_village/house/mediterranean_village_shepard",
+        "processors": "integrated_villages:mediterranean_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mediterranean_village/house/mediterranean_village_blacksmith",
+        "processors": "integrated_villages:mediterranean_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mediterranean_village/house/mediterranean_village_mechanic",
+        "processors": "integrated_villages:mediterranean_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

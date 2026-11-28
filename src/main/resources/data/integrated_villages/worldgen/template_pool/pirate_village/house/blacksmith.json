@@ -1,0 +1,15 @@
+{
+  "name": "integrated_villages:pirate_village/blacksmith",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:pirate_village/house/pirate_village_blacksmith",
+        "processors": "integrated_villages:pirate_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

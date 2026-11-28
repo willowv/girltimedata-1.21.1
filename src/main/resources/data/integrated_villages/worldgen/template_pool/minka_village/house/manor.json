@@ -1,0 +1,15 @@
+{
+  "name": "integrated_villages:minka_village/manor",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:minka_village/house/minka_village_manor",
+        "processors": "integrated_villages:minka_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

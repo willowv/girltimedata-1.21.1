@@ -1,0 +1,15 @@
+{
+  "name": "integrated_villages:clockwork_village/leatherworker1",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:clockwork_village/house/clockwork_village_leatherworker1",
+        "processors": "integrated_villages:clockwork_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

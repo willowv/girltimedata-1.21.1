@@ -10,6 +10,54 @@
       "nbt_piece_name": "integrated_villages:pirate_village/intersection/pirate_village_intersection2",
       "always_spawn_this_many": 1,
       "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:pirate_village/house/pirate_village_blacksmith",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:pirate_village/house/pirate_village_leatherworker",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:pirate_village/house/pirate_village_observatory",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:pirate_village/mobs/pirate_village_villager",
+      "never_spawn_more_than_this_many": 8
+    },
+    {
+      "nbt_piece_name": "integrated_villages:pirate_village/mobs/pirate_village_villager_baby",
+      "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "integrated_villages:pirate_village/mobs/pirate_village_villager_nitwit",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:pirate_village/mobs/pirate_village_villager_guard",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:integration/mobs/irons_priest",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:pirate_village/house/pirate_village_basichouse1",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:pirate_village/house/pirate_village_basichouse2",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:pirate_village/house/pirate_village_farmhouse",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:pirate_village/house/pirate_village_tavern",
+      "never_spawn_more_than_this_many": 1
     }
   ]
 }

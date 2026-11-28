@@ -1,0 +1,63 @@
+{
+  "processors": [
+    {
+      "processor_type": "integrated_api:integrated_block_replace_processor",
+      "input_block": "minecraft:purple_stained_glass_pane",
+      "required_mod": "bountiful",
+      "output_block": "bountiful:bountyboard",
+      "probability": 1,
+      "otherwise_air": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:magenta_glazed_terracotta",
+      "workstation_type": "generic",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:light_blue_glazed_terracotta",
+      "workstation_type": "librarian",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:purple_glazed_terracotta",
+      "workstation_type": "cleric",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:gray_glazed_terracotta",
+      "workstation_type": "mason",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:black_glazed_terracotta",
+      "workstation_type": "blacksmith",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:green_glazed_terracotta",
+      "workstation_type": "cartographer",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:pink_glazed_terracotta",
+      "workstation_type": "butcher",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "integrated_api:workstation_processor",
+      "input_block": "minecraft:sponge",
+      "workstation_type": "leatherworker",
+      "enable_integration": true
+    },
+    {
+      "processor_type": "girltimedata:decorative_poi"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "integrated_villages:mediterranean_village/bakery",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mediterranean_village/house/mediterranean_village_bakery",
+        "processors": "integrated_villages:mediterranean_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

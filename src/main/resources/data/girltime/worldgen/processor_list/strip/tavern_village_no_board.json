@@ -105,6 +105,9 @@
       "input_block": "minecraft:pink_glazed_terracotta",
       "workstation_type": "butcher",
       "enable_integration": true
+    },
+    {
+      "processor_type": "girltimedata:decorative_poi"
     }
   ]
 }

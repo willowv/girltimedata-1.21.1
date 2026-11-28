@@ -2,8 +2,89 @@
   "target_structure": "integrated_villages:marketstead_village",
   "pieces_spawn_counts": [
     {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_basichouse2",
+      "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
       "nbt_piece_name": "integrated_villages:marketstead_village/path/marketstead_village_intersection1",
       "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/mobs/marketstead_village_villager",
+      "never_spawn_more_than_this_many": 8
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/mobs/marketstead_village_villager_baby",
+      "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/mobs/marketstead_village_villager_nitwit",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/mobs/marketstead_village_villager_guard",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:integration/mobs/irons_priest",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_basichouse1",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_beastery",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_blacksmith",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_botanist",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_butcher",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_cleric",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_engineer",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_farmhouse",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_fisherman",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_fletcher",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_leatherworker",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_library",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_mason",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_stables",
       "never_spawn_more_than_this_many": 1
     }
   ]

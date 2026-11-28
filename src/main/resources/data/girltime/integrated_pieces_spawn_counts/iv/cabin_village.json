@@ -2,8 +2,71 @@
   "target_structure": "integrated_villages:cabin_village",
   "pieces_spawn_counts": [
     {
+      "nbt_piece_name": "integrated_villages:cabin_village/house/cabin_village_weaponsmith",
+      "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:cabin_village/house/cabin_village_basichouse1",
+      "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:cabin_village/house/cabin_village_basichouse2",
+      "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
       "nbt_piece_name": "integrated_villages:cabin_village/house/cabin_village_cleric",
       "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:cabin_village/mobs/cabin_village_villager",
+      "never_spawn_more_than_this_many": 8
+    },
+    {
+      "nbt_piece_name": "integrated_villages:cabin_village/mobs/cabin_village_villager_baby",
+      "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "integrated_villages:cabin_village/mobs/cabin_village_villager_nitwit",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:cabin_village/mobs/cabin_village_villager_guard",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:integration/mobs/irons_priest",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:cabin_village/house/cabin_village_armorer",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:cabin_village/house/cabin_village_farmer",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:cabin_village/house/cabin_village_fisherman",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:cabin_village/house/cabin_village_fletcher",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:cabin_village/house/cabin_village_leatherworker",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:cabin_village/house/cabin_village_mason",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:cabin_village/house/cabin_village_toolsmith",
       "never_spawn_more_than_this_many": 1
     }
   ]

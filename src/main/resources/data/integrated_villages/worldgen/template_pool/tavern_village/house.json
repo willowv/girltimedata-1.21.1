@@ -1,0 +1,87 @@
+{
+  "name": "integrated_villages:tavern_village/house",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/house/tavern_village_basichouse1",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/house/tavern_village_basichouse2",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/house/tavern_village_basichouse3",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/house/tavern_village_blacksmith",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/house/tavern_village_butcher",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/house/tavern_village_farmhouse1",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/house/tavern_village_farmhouse2",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/house/tavern_village_shepard",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/house/tavern_village_stable",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

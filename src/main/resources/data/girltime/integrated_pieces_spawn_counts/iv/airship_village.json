@@ -5,6 +5,30 @@
       "nbt_piece_name": "integrated_villages:airship_village/ship/airship_village_cartographer",
       "always_spawn_this_many": 1,
       "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:airship_village/mobs/airship_village_villager",
+      "never_spawn_more_than_this_many": 8
+    },
+    {
+      "nbt_piece_name": "integrated_villages:airship_village/mobs/airship_village_villager_baby",
+      "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "integrated_villages:airship_village/mobs/airship_village_villager_nitwit",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:airship_village/mobs/airship_village_villager_guard",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:integration/mobs/irons_priest",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:airship_village/mobs/airship_village_irons_priest",
+      "never_spawn_more_than_this_many": 0
     }
   ]
 }

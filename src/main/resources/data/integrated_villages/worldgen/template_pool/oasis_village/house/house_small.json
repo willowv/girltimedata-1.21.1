@@ -1,0 +1,51 @@
+{
+  "name": "integrated_villages:oasis_village/house_small",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:oasis_village/house/oasis_village_stables",
+        "processors": "integrated_villages:oasis_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:oasis_village/house/oasis_village_basichouse1",
+        "processors": "integrated_villages:oasis_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:oasis_village/house/oasis_village_basichouse2",
+        "processors": "integrated_villages:oasis_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:oasis_village/house/oasis_village_basichouse3",
+        "processors": "integrated_villages:oasis_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:oasis_village/house/oasis_village_basichouse4",
+        "processors": "integrated_villages:oasis_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

@@ -106,6 +106,9 @@
       "input_block": "minecraft:red_glazed_terracotta",
       "workstation_type": "leatherworker",
       "enable_integration": true
+    },
+    {
+      "processor_type": "girltimedata:decorative_poi"
     }
   ]
 }

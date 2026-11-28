@@ -1,0 +1,89 @@
+{
+  "target_structure": "integrated_villages:sunken_village",
+  "pieces_spawn_counts": [
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/mobs/swamp_village_villager",
+      "never_spawn_more_than_this_many": 8
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/mobs/swamp_village_villager_baby",
+      "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/mobs/swamp_village_villager_nitwit",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/mobs/swamp_village_villager_guard",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:integration/mobs/irons_priest",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/mobs/swamp_village_irons_priest",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_armorer",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_butcher",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_cartographer",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_cleric",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_farmer",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_fisherman",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_fletcher",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_generic_1",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_generic_2",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_generic_3",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_leatherworker",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_librarian",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_shepherd",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_smith",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_stonecutter",
+      "never_spawn_more_than_this_many": 1
+    }
+  ]
+}

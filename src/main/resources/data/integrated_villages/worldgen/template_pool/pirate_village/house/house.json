@@ -1,0 +1,33 @@
+{
+  "name": "integrated_villages:pirate_village/house",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:pirate_village/house/pirate_village_basichouse1",
+        "processors": "integrated_villages:pirate_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:pirate_village/house/pirate_village_basichouse2",
+        "processors": "integrated_villages:pirate_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:pirate_village/house/pirate_village_farmhouse",
+        "processors": "integrated_villages:pirate_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

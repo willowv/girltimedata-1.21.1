@@ -1,0 +1,78 @@
+{
+  "name": "integrated_villages:minka_village/house",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:minka_village/house/minka_village_basichouse1",
+        "processors": "integrated_villages:minka_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:minka_village/house/minka_village_basichouse2",
+        "processors": "integrated_villages:minka_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:minka_village/house/minka_village_basichouse3",
+        "processors": "integrated_villages:minka_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:minka_village/house/minka_village_farmhouse1",
+        "processors": "integrated_villages:minka_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:minka_village/house/minka_village_farmhouse2",
+        "processors": "integrated_villages:minka_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:minka_village/house/minka_village_blacksmith",
+        "processors": "integrated_villages:minka_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:minka_village/house/minka_village_stables",
+        "processors": "integrated_villages:minka_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:minka_village/house/minka_village_fletcher",
+        "processors": "integrated_villages:minka_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

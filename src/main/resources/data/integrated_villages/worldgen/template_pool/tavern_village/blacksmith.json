@@ -1,0 +1,15 @@
+{
+  "name": "integrated_villages:tavern_village/blacksmith",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 4,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/house/tavern_village_blacksmith",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

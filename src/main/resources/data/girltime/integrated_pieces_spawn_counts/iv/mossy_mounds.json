@@ -1,0 +1,74 @@
+{
+  "target_structure": "integrated_villages:mossy_mounds",
+  "pieces_spawn_counts": [
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_armorer",
+      "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/mobs/mossy_mounds_villager",
+      "never_spawn_more_than_this_many": 8
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/mobs/mossy_mounds_villager_baby",
+      "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/mobs/mossy_mounds_villager_nitwit",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/mobs/mossy_mounds_villager_guard",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:integration/mobs/irons_priest",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_basichouse1",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_basichouse2",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_cartographer",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_cleric",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_engineer",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_farmhouse",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_fisherman",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_library",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_mason",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_shepard",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_tavern",
+      "never_spawn_more_than_this_many": 1
+    }
+  ]
+}

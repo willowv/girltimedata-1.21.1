@@ -1,0 +1,24 @@
+{
+  "name": "integrated_villages:tavern_village/animalhouse",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/house/tavern_village_butcher",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/house/tavern_village_shepard",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

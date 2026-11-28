@@ -1,0 +1,141 @@
+{
+  "name": "integrated_villages:kutcha_village/house",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_mason",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_shepard",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_blacksmith",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_fisherman",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_weaponsmith",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_leatherworker",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_library",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_cartographer",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_basichouse1",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_basichouse2",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_basichouse3",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_basichouse4",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_basichouse5",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_basichouse6",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:kutcha_village/house/kutcha_village_basichouse7",
+        "processors": "integrated_villages:kutcha_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

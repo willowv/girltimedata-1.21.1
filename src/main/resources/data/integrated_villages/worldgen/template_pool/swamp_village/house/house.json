@@ -1,0 +1,148 @@
+{
+  "name": "integrated_villages:swamp_village/house/house",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 4,
+      "element": {
+        "projection": "rigid",
+        "element_type": "minecraft:empty_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_cartographer",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_armorer",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_butcher",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_cleric",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_farmer",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_fisherman",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_fletcher",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_leatherworker",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_librarian",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_shepherd",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_smith",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_stonecutter",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_generic_1",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_generic_2",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:swamp_village/house/swamp_village_house_generic_3",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

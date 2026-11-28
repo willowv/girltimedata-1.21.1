@@ -1,0 +1,24 @@
+{
+  "name": "integrated_villages:mossy_mounds/house",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mossy_mounds/house/mossy_mounds_shepard",
+        "processors": "integrated_villages:mossy_mounds_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mossy_mounds/house/mossy_mounds_mason",
+        "processors": "integrated_villages:mossy_mounds_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

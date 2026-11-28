@@ -1,0 +1,69 @@
+{
+  "name": "integrated_villages:marketstead_village/house",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_fletcher",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_farmhouse",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_library",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_mason",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_cleric",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_blacksmith",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_butcher",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "integrated_villages:marketstead_village/marketstead_village_villager",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "location": "integrated_villages:marketstead_village/mobs/marketstead_village_villager",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}

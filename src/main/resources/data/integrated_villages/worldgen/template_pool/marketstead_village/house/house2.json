@@ -1,0 +1,78 @@
+{
+  "name": "integrated_villages:marketstead_village/house",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_fisherman",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_engineer",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_leatherworker",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_botanist",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_beastery",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_basichouse1",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_basichouse2",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:marketstead_village/house/marketstead_village_stables",
+        "processors": "integrated_villages:marketstead_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

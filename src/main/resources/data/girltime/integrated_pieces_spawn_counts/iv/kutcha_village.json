@@ -1,0 +1,95 @@
+{
+  "target_structure": "integrated_villages:kutcha_village",
+  "pieces_spawn_counts": [
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_basichouse1",
+      "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/mobs/kutcha_village_villager",
+      "never_spawn_more_than_this_many": 8
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/mobs/kutcha_village_villager_baby",
+      "never_spawn_more_than_this_many": 2
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/mobs/kutcha_village_villager_nitwit",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/mobs/kutcha_village_villager_guard",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:integration/mobs/irons_priest",
+      "never_spawn_more_than_this_many": 0
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_basichouse2",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_basichouse3",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_basichouse4",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_basichouse5",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_basichouse6",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_basichouse7",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_blacksmith",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_cartographer",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_farmhouse1",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_farmhouse2",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_fisherman",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_leatherworker",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_library",
+      "never_spawn_more_than_this_many": 1,
+      "always_spawn_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_mason",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_shepard",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_weaponsmith",
+      "never_spawn_more_than_this_many": 1
+    }
+  ]
+}
