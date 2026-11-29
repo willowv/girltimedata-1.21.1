@@ -4,7 +4,7 @@
             "total_exp_required": 0,
             "groups": [
                 {
-                    "num_to_select": 2,
+                    "num_to_select": 1,
                     "trades": [
                         {
                             "result": {
@@ -20,21 +20,6 @@
                             },
                             "trader_experience": 30,
                             "price_multiplier": 0
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:charcoal",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 12 }
-                                ]
-                            },
-                            "trader_experience": 5,
-                            "price_multiplier": 0.025
                         }
                     ]
                 },
@@ -44,77 +29,77 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald"
+                                "name": "minecraft:cooked_porkchop"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:chicken",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
+                                    { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "trader_experience": 5,
-                            "price_multiplier": 0.015
+                            "trader_experience": 10,
+                            "price_multiplier": 0.025
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald"
+                                "name": "minecraft:cooked_beef"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:porkchop",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
+                                    { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "trader_experience": 5,
-                            "price_multiplier": 0.015
+                            "trader_experience": 10,
+                            "price_multiplier": 0.025
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald"
+                                "name": "minecraft:cooked_chicken"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:beef",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
+                                    { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "trader_experience": 5,
-                            "price_multiplier": 0.015
+                            "trader_experience": 10,
+                            "price_multiplier": 0.025
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald"
+                                "name": "minecraft:cooked_mutton"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:mutton",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
+                                    { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "trader_experience": 5,
-                            "price_multiplier": 0.015
+                            "trader_experience": 10,
+                            "price_multiplier": 0.025
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald"
+                                "name": "farmersdelight:smoked_ham"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:egg",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
+                                    { "function": "minecraft:set_count", "count": 12 }
                                 ]
                             },
-                            "trader_experience": 5,
-                            "price_multiplier": 0.015
+                            "trader_experience": 10,
+                            "price_multiplier": 0.025
                         }
                     ]
                 }
@@ -123,41 +108,6 @@
         {
             "total_exp_required": 10,
             "groups": [
-                {
-                    "num_to_select": 2,
-                    "trades": [
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "farmersdelight:ham",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
-                                ]
-                            },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.015
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:bread",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 7 }
-                                ]
-                            },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.02
-                        }
-                    ]
-                },
                 {
                     "num_to_select": 2,
                     "trades": [
@@ -173,13 +123,13 @@
                                     { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 60,
                             "price_multiplier": 0.05
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "farmersdelight:egg_sandwich"
+                                "name": "farmersdelight:chicken_soup"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -188,22 +138,7 @@
                                     { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.05
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "farmersdelight:cabbage_rolls"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "more_nuggets:emerald_nugget",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 18 }
-                                ]
-                            },
-                            "trader_experience": 10,
+                            "trader_experience": 60,
                             "price_multiplier": 0.05
                         }
                     ]
@@ -228,7 +163,7 @@
                                     { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "trader_experience": 20,
+                            "trader_experience": 80,
                             "price_multiplier": 0.06
                         },
                         {
@@ -243,7 +178,7 @@
                                     { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "trader_experience": 20,
+                            "trader_experience": 80,
                             "price_multiplier": 0.06
                         }
                     ]
@@ -268,7 +203,7 @@
                                     { "function": "minecraft:set_count", "count": 36 }
                                 ]
                             },
-                            "trader_experience": 30,
+                            "trader_experience": 100,
                             "price_multiplier": 0.075
                         },
                         {
@@ -283,7 +218,7 @@
                                     { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "trader_experience": 30,
+                            "trader_experience": 100,
                             "price_multiplier": 0.06
                         }
                     ]

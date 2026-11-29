@@ -4,7 +4,7 @@
             "total_exp_required": 0,
             "groups": [
                 {
-                    "num_to_select": 5,
+                    "num_to_select": 1,
                     "trades": [
                         {
                             "result": {
@@ -20,43 +20,18 @@
                             },
                             "trader_experience": 30,
                             "price_multiplier": 0
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:charcoal",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 12 }
-                                ]
-                            },
-                            "trader_experience": 5,
-                            "price_multiplier": 0.025
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:string",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 14 }
-                                ]
-                            },
-                            "trader_experience": 5,
-                            "price_multiplier": 0.035
-                        },
+                        }
+                    ]
+                },
+                {
+                    "num_to_select": 1,
+                    "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:cod",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 4 }
+                                    { "function": "minecraft:set_count", "count": 2 }
                                 ]
                             },
                             "cost_a": {
@@ -74,7 +49,7 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:salmon",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 3 }
+                                    { "function": "minecraft:set_count", "count": 2 }
                                 ]
                             },
                             "cost_a": {
@@ -85,6 +60,59 @@
                                 ]
                             },
                             "trader_experience": 5,
+                            "price_multiplier": 0.025
+                        }
+                    ]
+                },
+                {
+                    "num_to_select": 2,
+                    "trades": [
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:cooked_cod"
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 9 }
+                                ]
+                            },
+                            "trader_experience": 10,
+                            "price_multiplier": 0.025
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:cooked_salmon"
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 9 }
+                                ]
+                            },
+                            "trader_experience": 10,
+                            "price_multiplier": 0.025
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:dried_kelp",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 12 }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 10,
                             "price_multiplier": 0.025
                         }
                     ]
@@ -100,35 +128,32 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:dried_kelp_block",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 10 }
-                                ]
-                            },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.025
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:ink_sac",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 2 }
-                                ]
+                                "name": "farmersdelight:cod_roll"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 10 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "trader_experience": 60,
+                            "price_multiplier": 0.05
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "farmersdelight:salmon_roll"
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 60,
+                            "price_multiplier": 0.05
                         }
                     ]
                 }
@@ -143,37 +168,32 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 5 }
-                                ]
+                                "name": "farmersdelight:kelp_roll"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:pufferfish"
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 27 }
+                                ]
                             },
-                            "trader_experience": 20,
-                            "max_uses": 1,
-                            "price_multiplier": 0
+                            "trader_experience": 80,
+                            "price_multiplier": 0.06
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 5 }
-                                ]
+                                "name": "farmersdelight:fish_stew"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:tropical_fish",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 10 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "trader_experience": 20,
-                            "max_uses": 1,
-                            "price_multiplier": 0.025
+                            "trader_experience": 80,
+                            "price_multiplier": 0.06
                         }
                     ]
                 }
@@ -183,23 +203,37 @@
             "total_exp_required": 150,
             "groups": [
                 {
-                    "num_to_select": 1,
+                    "num_to_select": 2,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 10 }
-                                ]
+                                "name": "farmersdelight:squid_ink_pasta"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:pufferfish_bucket"
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 36 }
+                                ]
                             },
-                            "trader_experience": 30,
-                            "max_uses": 1,
-                            "price_multiplier": 0
+                            "trader_experience": 100,
+                            "price_multiplier": 0.075
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "farmersdelight:baked_cod_stew"
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 36 }
+                                ]
+                            },
+                            "trader_experience": 100,
+                            "price_multiplier": 0.075
                         }
                     ]
                 }
