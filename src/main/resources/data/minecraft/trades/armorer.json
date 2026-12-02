@@ -4,7 +4,7 @@
             "total_exp_required": 0,
             "groups": [
                 {
-                    "num_to_select": 3,
+                    "num_to_select": 6,
                     "trades": [
                         {
                             "result": {
@@ -19,37 +19,102 @@
                                 ]
                             },
                             "trader_experience": 30,
-                            "price_multiplier": 0
+                            "price_multiplier": 0.005
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald"
+                                "name": "minecraft:leather_helmet",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:coal",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 15 }
+                                    { "function": "minecraft:set_count", "count": 30 }
                                 ]
                             },
                             "trader_experience": 5,
-                            "price_multiplier": 0.035
+                            "price_multiplier": 0.075
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald"
+                                "name": "minecraft:leather_chestplate",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:raw_iron",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
+                                    { "function": "minecraft:set_count", "count": 43 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.015
+                            "trader_experience": 5,
+                            "price_multiplier": 0.105
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:leather_leggings",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 40 }
+                                ]
+                            },
+                            "trader_experience": 5,
+                            "price_multiplier": 0.1
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:leather_boots",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 35 }
+                                ]
+                            },
+                            "trader_experience": 5,
+                            "price_multiplier": 0.085
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "shieldexp:wooden_shield",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 30 }
+                                ]
+                            },
+                            "trader_experience": 5,
+                            "price_multiplier": 0.075
                         }
                     ]
                 }
@@ -64,37 +129,11 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:leather_helmet"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "more_nuggets:emerald_nugget",
+                                "name": "minecraft:golden_helmet",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 30 }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
                                 ]
-                            },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.075
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:leather_chestplate"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "more_nuggets:emerald_nugget",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 48 }
-                                ]
-                            },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.1
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:leather_leggings"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -103,38 +142,85 @@
                                     { "function": "minecraft:set_count", "count": 42 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.1
+                            "trader_experience": 30,
+                            "price_multiplier": 0.105
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:leather_boots"
+                                "name": "minecraft:golden_chestplate",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 24 }
+                                    { "function": "minecraft:set_count", "count": 60 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.075
+                            "trader_experience": 30,
+                            "price_multiplier": 0.15
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "shieldexp:wooden_shield"
+                                "name": "minecraft:golden_leggings",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 42 }
+                                    { "function": "minecraft:set_count", "count": 57 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.1
+                            "trader_experience": 30,
+                            "price_multiplier": 0.14
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:golden_boots",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 49 }
+                                ]
+                            },
+                            "trader_experience": 30,
+                            "price_multiplier": 0.12
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "shieldexp:golden_shield",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 35 }
+                                ]
+                            },
+                            "trader_experience": 30,
+                            "price_multiplier": 0.085
                         }
                     ]
                 }
@@ -149,22 +235,30 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:chainmail_helmet"
+                                "name": "minecraft:chainmail_helmet",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 26 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "trader_experience": 40,
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:chainmail_chestplate"
+                                "name": "minecraft:chainmail_chestplate",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 26 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -173,38 +267,46 @@
                                     { "function": "minecraft:set_count", "count": 13 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "trader_experience": 40,
+                            "price_multiplier": 0.03
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:chainmail_leggings"
+                                "name": "minecraft:chainmail_leggings",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 26 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 11 }
+                                    { "function": "minecraft:set_count", "count": 12 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "trader_experience": 40,
+                            "price_multiplier": 0.03
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:chainmail_boots"
+                                "name": "minecraft:chainmail_boots",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 26 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
+                                    { "function": "minecraft:set_count", "count": 10 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.015
+                            "trader_experience": 40,
+                            "price_multiplier": 0.025
                         }
                     ]
                 }
@@ -219,76 +321,96 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:iron_helmet"
+                                "name": "minecraft:iron_helmet",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 5 }
+                                    { "function": "minecraft:set_count", "count": 10 }
                                 ]
                             },
-                            "trader_experience": 30,
-                            "price_multiplier": 0.015
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:iron_chestplate"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
-                                ]
-                            },
-                            "trader_experience": 30,
+                            "trader_experience": 50,
                             "price_multiplier": 0.025
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:iron_leggings"
+                                "name": "minecraft:iron_chestplate",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 7 }
+                                    { "function": "minecraft:set_count", "count": 14 }
                                 ]
                             },
-                            "trader_experience": 30,
-                            "price_multiplier": 0.02
+                            "trader_experience": 50,
+                            "price_multiplier": 0.035
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:iron_boots"
+                                "name": "minecraft:iron_leggings",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 4 }
+                                    { "function": "minecraft:set_count", "count": 13 }
                                 ]
                             },
-                            "trader_experience": 30,
-                            "price_multiplier": 0.015
+                            "trader_experience": 50,
+                            "price_multiplier": 0.03
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "shieldexp:iron_shield"
+                                "name": "minecraft:iron_boots",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 12 }
                                 ]
                             },
-                            "trader_experience": 30,
+                            "trader_experience": 50,
+                            "price_multiplier": 0.03
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "shieldexp:iron_shield",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:emerald",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 10 }
+                                ]
+                            },
+                            "trader_experience": 50,
                             "price_multiplier": 0.025
                         }
                     ]
@@ -299,75 +421,97 @@
             "total_exp_required": 250,
             "groups": [
                 {
-                    "num_to_select": 4,
+                    "num_to_select": 5,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:iron_helmet",
+                                "name": "minecraft:diamond_helmet",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 16 }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 21 }
+                                    { "function": "minecraft:set_count", "count": 22 }
                                 ]
                             },
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.055
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:iron_chestplate",
+                                "name": "minecraft:diamond_chestplate",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 16 }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 24 }
+                                    { "function": "minecraft:set_count", "count": 32 }
                                 ]
                             },
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.08
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:iron_leggings",
+                                "name": "minecraft:diamond_leggings",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 16 }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 23 }
+                                    { "function": "minecraft:set_count", "count": 30 }
                                 ]
                             },
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.075
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:iron_boots",
+                                "name": "minecraft:diamond_boots",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 16 }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 20 }
+                                    { "function": "minecraft:set_count", "count": 26 }
                                 ]
                             },
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.065
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "shieldexp:diamond_shield",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:emerald",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 22 }
+                                ]
+                            },
+                            "price_multiplier": 0.055
                         }
                     ]
                 }

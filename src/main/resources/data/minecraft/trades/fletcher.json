@@ -4,7 +4,7 @@
             "total_exp_required": 0,
             "groups": [
                 {
-                    "num_to_select": 5,
+                    "num_to_select": 4,
                     "trades": [
                         {
                             "result": {
@@ -19,7 +19,7 @@
                                 ]
                             },
                             "trader_experience": 30,
-                            "price_multiplier": 0
+                            "price_multiplier": 0.005
                         },
                         {
                             "result": {
@@ -37,7 +37,7 @@
                                 ]
                             },
                             "trader_experience": 1,
-                            "price_multiplier": 0.035
+                            "price_multiplier": 0.04
                         },
                         {
                             "result": {
@@ -71,22 +71,31 @@
                                 ]
                             },
                             "trader_experience": 5,
-                            "price_multiplier": 0.025
-                        },
+                            "price_multiplier": 0.02
+                        }
+                    ]
+                },
+                {
+                    "num_to_select": 1,
+                    "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:bow"
+                                "name": "minecraft:bow",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "more_nuggets:emerald_nugget",
+                                "name": "minecraft:emerald",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
                             "trader_experience": 5,
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.045
                         }
                     ]
                 }
@@ -96,23 +105,32 @@
             "total_exp_required": 10,
             "groups": [
                 {
-                    "num_to_select": 2,
+                    "num_to_select": 1,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:crossbow"
+                                "name": "minecraft:crossbow",
+                                "functions": [
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "more_nuggets:emerald_nugget",
+                                "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 27 }
+                                    { "function": "minecraft:set_count", "count": 21 }
                                 ]
                             },
                             "trader_experience": 10,
-                            "price_multiplier": 0.075
-                        },
+                            "price_multiplier": 0.05
+                        }
+                    ]
+                },
+                {
+                    "num_to_select": 1,
+                    "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
@@ -170,7 +188,7 @@
                                 ]
                             },
                             "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
@@ -201,7 +219,7 @@
                                 ]
                             },
                             "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "price_multiplier": 0.02
                         }
                     ]
                 }
@@ -242,7 +260,7 @@
                                 ]
                             },
                             "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
@@ -273,7 +291,7 @@
                                 ]
                             },
                             "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "price_multiplier": 0.02
                         }
                     ]
                 }
@@ -313,7 +331,7 @@
                                     { "function": "minecraft:set_count", "count": 16 }
                                 ]
                             },
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.04
                         },
                         {
                             "result": {
@@ -343,7 +361,7 @@
                                     { "function": "minecraft:set_count", "count": 16 }
                                 ]
                             },
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.04
                         }
                     ]
                 }

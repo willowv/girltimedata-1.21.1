@@ -1,0 +1,15 @@
+[
+    { "function": "minecraft:set_enchantments", "enchantments": { "minecraft:vanishing_curse": 1, "girltimedata:fragility": 1 } },
+    {
+        "function": "minecraft:set_lore",
+        "mode": "replace_all",
+        "entity": "this",
+        "lore": [
+            {
+                "text": "Villager-made. Enchanted to keep you coming back.",
+                "color": "gray",
+                "italic": false
+            }
+        ]
+    }
+]
