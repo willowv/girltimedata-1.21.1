@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aba"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:iron_ingot"
+    },
+    "b": {
+      "item": "minecraft:black_dye"
+    },
+    "c": {
+      "item": "selfexpression:cloth"
+    },
+    "d": {
+      "item": "selfexpression_slim:small_base_chestplate"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:netsvel_chestplate",
+    "count": 1
+  }
+}

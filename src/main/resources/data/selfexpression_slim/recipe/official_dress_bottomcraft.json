@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "bcb",
+    "ada"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:black_dye"
+    },
+    "b": {
+      "item": "minecraft:blue_dye"
+    },
+    "c": {
+      "item": "selfexpression_slim:small_base_leggings"
+    },
+    "d": {
+      "item": "selfexpression:cloth"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:official_dress_leggings",
+    "count": 1
+  }
+}

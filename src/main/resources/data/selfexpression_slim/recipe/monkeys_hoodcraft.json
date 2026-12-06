@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:brown_dye"
+    },
+    "b": {
+      "item": "minecraft:jungle_log"
+    },
+    "c": {
+      "item": "selfexpression:cloth"
+    },
+    "d": {
+      "item": "selfexpression_slim:small_base_helmet"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:monkey_helmet",
+    "count": 1
+  }
+}

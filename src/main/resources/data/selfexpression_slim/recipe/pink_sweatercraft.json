@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:pink_dye"
+    },
+    "b": {
+      "item": "selfexpression:cloth"
+    },
+    "c": {
+      "item": "selfexpression_slim:small_base_chestplate"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:pink_sweater_chestplate",
+    "count": 1
+  }
+}

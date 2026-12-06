@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "bcb",
+    "ddd"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:white_dye"
+    },
+    "b": {
+      "item": "selfexpression:cloth"
+    },
+    "c": {
+      "item": "selfexpression_slim:small_base_boots"
+    },
+    "d": {
+      "item": "minecraft:black_dye"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:green_sweater_boots",
+    "count": 1
+  }
+}

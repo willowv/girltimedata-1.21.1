@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:pink_dye"
+    },
+    "b": {
+      "item": "minecraft:pink_wool"
+    },
+    "c": {
+      "item": "selfexpression:cloth"
+    },
+    "d": {
+      "item": "selfexpression_slim:small_base_helmet"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:pink_pajamas_helmet",
+    "count": 1
+  }
+}

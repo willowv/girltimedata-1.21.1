@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aba",
+    "cdc",
+    "efe"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:white_dye"
+    },
+    "b": {
+      "item": "minecraft:tnt"
+    },
+    "c": {
+      "item": "selfexpression:cloth"
+    },
+    "d": {
+      "item": "selfexpression_slim:small_base_chestplate"
+    },
+    "e": {
+      "item": "minecraft:brown_dye"
+    },
+    "f": {
+      "item": "minecraft:leather"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:west_bandit_chestplate",
+    "count": 1
+  }
+}

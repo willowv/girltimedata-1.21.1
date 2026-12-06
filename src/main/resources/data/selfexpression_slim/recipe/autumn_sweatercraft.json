@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "eee"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:red_dye"
+    },
+    "b": {
+      "item": "minecraft:acacia_leaves"
+    },
+    "c": {
+      "item": "selfexpression:cloth"
+    },
+    "d": {
+      "item": "selfexpression_slim:small_base_chestplate"
+    },
+    "e": {
+      "item": "minecraft:brown_dye"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:autumn_sweater_chestplate",
+    "count": 1
+  }
+}

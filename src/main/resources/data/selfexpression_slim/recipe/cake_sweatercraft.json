@@ -1,0 +1,32 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aba",
+    "cdc",
+    "efe"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:milk_bucket"
+    },
+    "b": {
+      "item": "minecraft:cake"
+    },
+    "c": {
+      "item": "selfexpression:cloth"
+    },
+    "d": {
+      "item": "selfexpression_slim:small_base_chestplate"
+    },
+    "e": {
+      "item": "minecraft:wheat"
+    },
+    "f": {
+      "item": "minecraft:sugar"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:cake_sweater_chestplate",
+    "count": 1
+  }
+}

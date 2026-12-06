@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aba",
+    "aca",
+    "ccc"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:red_dye"
+    },
+    "b": {
+      "item": "minecraft:tnt"
+    },
+    "c": {
+      "item": "selfexpression:cloth"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:west_bandit_helmet",
+    "count": 1
+  }
+}

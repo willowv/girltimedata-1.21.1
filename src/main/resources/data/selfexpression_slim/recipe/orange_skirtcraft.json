@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aaa",
+    "bcb",
+    "ded"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:orange_dye"
+    },
+    "b": {
+      "item": "selfexpression:cloth"
+    },
+    "c": {
+      "item": "selfexpression_slim:small_base_leggings"
+    },
+    "d": {
+      "item": "minecraft:yellow_dye"
+    },
+    "e": {
+      "item": "minecraft:shears"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:orange_skirt_leggings",
+    "count": 1
+  }
+}

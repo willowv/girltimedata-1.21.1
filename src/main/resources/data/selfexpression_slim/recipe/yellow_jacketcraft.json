@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "a a",
+    "bcb",
+    "aaa"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:yellow_dye"
+    },
+    "b": {
+      "item": "selfexpression:cloth"
+    },
+    "c": {
+      "item": "selfexpression_slim:small_base_chestplate"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:yellow_jacket_chestplate",
+    "count": 1
+  }
+}

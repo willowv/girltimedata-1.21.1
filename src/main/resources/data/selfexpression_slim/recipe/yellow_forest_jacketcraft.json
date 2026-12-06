@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aea"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:brown_dye"
+    },
+    "b": {
+      "item": "minecraft:acacia_leaves"
+    },
+    "c": {
+      "item": "selfexpression:cloth"
+    },
+    "d": {
+      "item": "selfexpression_slim:small_base_chestplate"
+    },
+    "e": {
+      "item": "minecraft:light_gray_dye"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:yellow_forest_chestplate",
+    "count": 1
+  }
+}

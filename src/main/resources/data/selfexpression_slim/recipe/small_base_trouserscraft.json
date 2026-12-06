@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " a ",
+    "aba",
+    "a a"
+  ],
+  "key": {
+    "a": {
+      "item": "selfexpression:cloth"
+    },
+    "b": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:small_base_leggings",
+    "count": 1
+  }
+}

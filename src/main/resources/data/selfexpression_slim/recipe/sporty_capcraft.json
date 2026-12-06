@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aba",
+    "c c"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:red_dye"
+    },
+    "b": {
+      "item": "selfexpression_slim:small_base_helmet"
+    },
+    "c": {
+      "item": "selfexpression:cloth"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:sporty_helmet",
+    "count": 1
+  }
+}

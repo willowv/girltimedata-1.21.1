@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aba",
+    "cdc",
+    "eae"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:red_dye"
+    },
+    "b": {
+      "item": "minecraft:red_mushroom"
+    },
+    "c": {
+      "item": "selfexpression:cloth"
+    },
+    "d": {
+      "item": "selfexpression_slim:small_base_leggings"
+    },
+    "e": {
+      "item": "minecraft:white_dye"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:mushroom_leggings",
+    "count": 1
+  }
+}

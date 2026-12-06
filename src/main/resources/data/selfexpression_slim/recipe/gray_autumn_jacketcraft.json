@@ -1,0 +1,29 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aba",
+    "cdc",
+    "aea"
+  ],
+  "key": {
+    "a": {
+      "item": "minecraft:gray_dye"
+    },
+    "b": {
+      "item": "minecraft:gray_wool"
+    },
+    "c": {
+      "item": "selfexpression:cloth"
+    },
+    "d": {
+      "item": "selfexpression_slim:small_base_chestplate"
+    },
+    "e": {
+      "item": "minecraft:white_dye"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:gray_autumn_chestplate",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "aba",
+    "cdc",
+    "ccc"
+  ],
+  "key": {
+    "a": {
+      "item": "selfexpression:cloth"
+    },
+    "b": {
+      "item": "minecraft:echo_shard"
+    },
+    "c": {
+      "item": "minecraft:black_dye"
+    },
+    "d": {
+      "item": "selfexpression_slim:small_base_leggings"
+    }
+  },
+  "result": {
+    "id": "selfexpression_slim:paradox_leggings",
+    "count": 1
+  }
+}
