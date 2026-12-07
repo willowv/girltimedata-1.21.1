@@ -19,5 +19,5 @@
   },
   "use_bounding_box_hack": true,
   "spawn_overrides": {},
-  "max_distance_from_center": 45
+  "max_distance_from_center": 67
 }
