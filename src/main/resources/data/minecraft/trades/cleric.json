@@ -4,7 +4,7 @@
             "total_exp_required": 0,
             "groups": [
                 {
-                    "num_to_select": 3,
+                    "num_to_select": 4,
                     "trades": [
                         {
                             "result": {
@@ -19,34 +19,64 @@
                                 ]
                             },
                             "trader_experience": 30,
-                            "price_multiplier": 0
+                            "price_multiplier": 0.005
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:blaze_rod"
-                            },
-                            "trader_experience": 10,
-                            "price_multiplier": 0
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:redstone"
+                                "name": "minecraft:potion",
+                                "functions": [
+                                    { "function": "minecraft:set_potion", "id": "apothic_attributes:knowledge" },
+                                    { "function": "minecraft:set_count", "count": 3 }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 5 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "trader_experience": 0,
-                            "price_multiplier": 0.015
+                            "trader_experience": 5,
+                            "price_multiplier": 0.065
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:splash_potion",
+                                "functions": [
+                                    { "function": "minecraft:set_potion", "id": "minecraft:slowness" },
+                                    { "function": "minecraft:set_count", "count": 3 }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 5,
+                            "price_multiplier": 0.045
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:splash_potion",
+                                "functions": [
+                                    { "function": "minecraft:set_potion", "id": "minecraft:weakness" },
+                                    { "function": "minecraft:set_count", "count": 3 }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 5,
+                            "price_multiplier": 0.045
                         }
                     ]
                 }
@@ -56,52 +86,45 @@
             "total_exp_required": 10,
             "groups": [
                 {
-                    "num_to_select": 3,
+                    "num_to_select": 2,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:blaze_powder"
+                                "name": "minecraft:splash_potion",
+                                "functions": [
+                                    { "function": "minecraft:set_potion", "id": "apothic_attributes:fatigue" },
+                                    { "function": "minecraft:set_count", "count": 3 }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 11 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "trader_experience": 30,
+                            "price_multiplier": 0.045
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:nether_wart",
+                                "name": "minecraft:splash_potion",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 20 }
+                                    { "function": "minecraft:set_potion", "id": "girltimedata:glowing" },
+                                    { "function": "minecraft:set_count", "count": 3 }
                                 ]
-                            },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.05
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:glass_bottle",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "trader_experience": 30,
+                            "price_multiplier": 0.02
                         }
                     ]
                 }
@@ -111,37 +134,45 @@
             "total_exp_required": 70,
             "groups": [
                 {
-                    "num_to_select": 1,
+                    "num_to_select": 2,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:spider_eye"
+                                "name": "minecraft:splash_potion",
+                                "functions": [
+                                    { "function": "minecraft:set_potion", "id": "apothic_attributes:levitation" },
+                                    { "function": "minecraft:set_count", "count": 3 }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 7 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "trader_experience": 20,
-                            "price_multiplier": 0.035
+                            "trader_experience": 40,
+                            "price_multiplier": 0.065
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:turtle_scute"
+                                "name": "minecraft:splash_potion",
+                                "functions": [
+                                    { "function": "minecraft:set_potion", "id": "apothic_attributes:sundering" },
+                                    { "function": "minecraft:set_count", "count": 3 }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 42 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "trader_experience": 20,
-                            "price_multiplier": 0.1
+                            "trader_experience": 40,
+                            "price_multiplier": 0.065
                         }
                     ]
                 }
@@ -151,52 +182,45 @@
             "total_exp_required": 150,
             "groups": [
                 {
-                    "num_to_select": 3,
+                    "num_to_select": 2,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:glowstone_dust"
+                                "name": "minecraft:splash_potion",
+                                "functions": [
+                                    { "function": "minecraft:set_potion", "id": "girltimedata:blindness" },
+                                    { "function": "minecraft:set_count", "count": 3 }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 9 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "trader_experience": 30,
-                            "price_multiplier": 0.025
+                            "trader_experience": 50,
+                            "price_multiplier": 0.065
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:lapis_lazuli"
+                                "name": "minecraft:splash_potion",
+                                "functions": [
+                                    { "function": "minecraft:set_potion", "id": "girltimedata:nausea" },
+                                    { "function": "minecraft:set_count", "count": 3 }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 9 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "trader_experience": 30,
-                            "price_multiplier": 0.025
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:gunpowder"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "more_nuggets:emerald_nugget",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 9 }
-                                ]
-                            },
-                            "trader_experience": 30,
-                            "price_multiplier": 0.025
+                            "trader_experience": 50,
+                            "price_multiplier": 0.065
                         }
                     ]
                 }
@@ -206,21 +230,43 @@
             "total_exp_required": 250,
             "groups": [
                 {
-                    "num_to_select": 1,
+                    "num_to_select": 2,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:ender_pearl"
+                                "name": "minecraft:splash_potion",
+                                "functions": [
+                                    { "function": "minecraft:set_potion", "id": "minecraft:strong_healing" },
+                                    { "function": "minecraft:set_count", "count": 3 }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 45 }
+                                    { "function": "minecraft:set_count", "count": 36 }
                                 ]
                             },
-                            "price_multiplier": 0.1
+                            "price_multiplier": 0.09
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:splash_potion",
+                                "functions": [
+                                    { "function": "minecraft:set_potion", "id": "minecraft:strong_harming" },
+                                    { "function": "minecraft:set_count", "count": 3 }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 36 }
+                                ]
+                            },
+                            "price_multiplier": 0.09
                         }
                     ]
                 }

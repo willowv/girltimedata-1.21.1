@@ -1,6 +1,8 @@
 package dev.willowv.girltimedata;
 
 import dev.willowv.girltimedata.poi.DecorativePoi;
+import dev.willowv.girltimedata.potion.GirlTimePotions;
+import dev.willowv.girltimedata.trade.CurrencyValues;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 
@@ -15,5 +17,7 @@ public final class GirlTimeData {
     public GirlTimeData(IEventBus modBus) {
         // Registers the girltimedata:decorative_poi structure processor type.
         DecorativePoi.PROCESSORS.register(modBus);
+        // Trade-only potions sold by clerics (glowing, blindness, nausea + long variants).
+        GirlTimePotions.POTIONS.register(modBus);
     }
 }
