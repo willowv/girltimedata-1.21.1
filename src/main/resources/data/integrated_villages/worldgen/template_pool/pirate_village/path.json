@@ -1,0 +1,23 @@
+{
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:pirate_village/path/pirate_village_path1",
+        "processors": "integrated_villages:pirate_village_dock_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:pirate_village/path/pirate_village_path2",
+        "processors": "integrated_villages:pirate_village_dock_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}
