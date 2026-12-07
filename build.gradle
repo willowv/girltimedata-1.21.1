@@ -151,7 +151,7 @@ dependencies {
     // Dev-only: structures targeted by cartographer exploration maps (data/minecraft/trades/cartographer.json, girltime:cartographer_map/* tags)
     // Dungeons and Taverns (nova_structures) is declared below as an implementation dependency
     localRuntime "maven.modrinth:QIt10I7z:4XIbhTdE" // Dungeons and Taverns Pillager Outpost Overhaul v2.2
-    localRuntime "maven.modrinth:Z8OZShAU:bpMwZSKf" // IDAS 1.13.7+1.21.1 NeoForge (requires Create, Supplementaries, Quark, Integrated API; declared below)
+    localRuntime "maven.modrinth:Z8OZShAU:AIc4TkZo" // IDAS 1.14.0+1.21.1 NeoForge (requires Create, Supplementaries, Quark, Integrated API; declared below)
     localRuntime "maven.modrinth:UNanzCXS:RvfqP9Zb" // MTR - Moog's Temples Reimagined 2.0.4
     localRuntime "maven.modrinth:OQAgZMH1:PiFoSPXI" // MVS - Moog's Voyager Structures 5.1.3
     localRuntime "maven.modrinth:1oUDhxuy:wcg4mE4e" // Moog's Structure Lib 3.4.2 NeoForge (required by MTR and MVS)
@@ -188,8 +188,9 @@ dependencies {
     implementation "maven.modrinth:tpehi7ww:BYUUUeZA" // Dungeons and Taverns (for Maps)
 
     // Starter villages (girltime:starter_villages) - copies of Integrated Villages structures
-    implementation "maven.modrinth:o1qh5qIF:B5BcNY1z" // Integrated Villages 1.3.3+1.21.1-neoforge
-    implementation "maven.modrinth:V6fKbpBN:W2kSUAja" // Integrated API 1.9.2 (required by Integrated Villages)
+    implementation "maven.modrinth:o1qh5qIF:dEgwYC3Z" // Integrated Villages 1.4.0+1.21.1-neoforge
+    implementation "maven.modrinth:V6fKbpBN:wXucvJM3" // Integrated API 1.10.1 (required by Integrated Villages; IV 1.4.0 needs >=1.10.0)
+    localRuntime "maven.modrinth:Yysh5NsL:vz1717Cz" // Integrated Patches 1.3.0 (NeoForge 1.21.1; replaces the run/mods jar)
     // Integrated Villages also requires Create and Supplementaries (+ Moonlight), declared elsewhere in this block
     implementation "maven.modrinth:qnQsVE2z:pMjjsBGF" // Quark 4.1-488 (optional for Integrated Villages; needed for Minka village)
     implementation "maven.modrinth:MVARlG2f:9GjNW2Gf" // Zeta 1.1-40 (required by Quark)
@@ -231,7 +232,7 @@ neoForge.ideSyncTask generateModMetadata
 
 // Starter villages (girltime:starter/<name>) are generated from girltimedata's Integrated Villages structure
 // overrides, so both stay in sync; only the structure sets differ. The starter airship is hand-written.
-def starterVillages = ['cabin_village', 'clockwork_village', 'kutcha_village', 'marketstead_village',
+def starterVillages = ['cabin_village', 'clockwork_village', 'kutcha_village', 'mangrove_village', 'marketstead_village',
                        'mediterranean_village', 'minka_village', 'mossy_mounds', 'oasis_village',
                        'pirate_village', 'sunken_village', 'tavern_village']
 var generateStarterVillages = tasks.register("generateStarterVillages", Sync) {

@@ -45,6 +45,10 @@
       "weight": 8000
     },
     {
+      "structure": "girltime:starter/mangrove_village",
+      "weight": 7000
+    },
+    {
       "structure": "girltime:starter/airship_village",
       "weight": 1
     }

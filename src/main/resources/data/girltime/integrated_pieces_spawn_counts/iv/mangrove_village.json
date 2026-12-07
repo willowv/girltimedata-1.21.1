@@ -1,0 +1,55 @@
+{
+  "target_structure": "integrated_villages:mangrove_village",
+  "pieces_spawn_counts": [
+    {
+      "nbt_piece_name": "integrated_villages:mangrove_village/house/mangrove_village_armorer",
+      "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mangrove_village/house/mangrove_village_cleric",
+      "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mangrove_village/house/mangrove_village_farmer",
+      "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mangrove_village/house/mangrove_village_librarian",
+      "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mangrove_village/house/mangrove_village_waystone_hut",
+      "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mangrove_village/house/mangrove_village_cartographer",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mangrove_village/house/mangrove_village_fisherman",
+      "always_spawn_this_many": 1,
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mangrove_village/house/mangrove_village_fletcher",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mangrove_village/house/mangrove_village_frog_nursery",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mangrove_village/house/mangrove_village_frog_temple",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mangrove_village/house/mangrove_village_small_house",
+      "never_spawn_more_than_this_many": 3
+    }
+  ]
+}

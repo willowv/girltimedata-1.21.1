@@ -43,6 +43,10 @@
     {
       "structure": "integrated_villages:sunken_village",
       "weight": 11
+    },
+    {
+      "structure": "integrated_villages:mangrove_village",
+      "weight": 7
     }
   ],
   "placement": {
