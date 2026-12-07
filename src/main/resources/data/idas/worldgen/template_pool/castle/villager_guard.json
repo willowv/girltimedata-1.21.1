@@ -1,9 +1,11 @@
 {
+  "name": "idas:castle/castle_villager_guard",
   "fallback": "minecraft:empty",
   "elements": [
     {
       "weight": 1,
       "element": {
+        "projection": "rigid",
         "element_type": "minecraft:empty_pool_element"
       }
     }
