@@ -142,6 +142,35 @@ dependencies {
     localRuntime "maven.modrinth:s3dmwKy5:S2TfWrZR" // GlitchCore 2.1.0.2 (required by BoP)
     // Dev-only: ModernFix (perf.cache_strongholds caches ring spots and rejects chunks outside a ring band); tests StarterRingPositionsMixin against it
     localRuntime "maven.modrinth:nmDcB62a:ZDZENbHH" // ModernFix 5.27.27+mc1.21.1 NeoForge
+    // Dev-only: Enchantment Descriptions shows the .desc lang entries for girltimedata enchantments in tooltips
+    localRuntime "maven.modrinth:UVtY3ZAC:IktklYWh" // Enchantment Descriptions 21.1.11 NeoForge
+    localRuntime "maven.modrinth:uy4Cnpcm:1sdJl7J1" // Bookshelf 21.1.81 NeoForge (required by Enchantment Descriptions)
+    localRuntime "maven.modrinth:aaRl8GiW:EE1FHDyD" // Prickle 21.1.11 NeoForge (required by Enchantment Descriptions)
+    // Dev-only: Puffish Attributes registers the attributes used by girltimedata shield enchantments (stamina, stealth, ranged_resistance)
+    localRuntime "maven.modrinth:FCFcFw09:lUoRvJpE" // Puffish Attributes 0.8.4 NeoForge
+    // Dev-only: structures targeted by cartographer exploration maps (data/minecraft/trades/cartographer.json, girltime:cartographer_map/* tags)
+    // Dungeons and Taverns (nova_structures) is declared below as an implementation dependency
+    localRuntime "maven.modrinth:QIt10I7z:4XIbhTdE" // Dungeons and Taverns Pillager Outpost Overhaul v2.2
+    localRuntime "maven.modrinth:Z8OZShAU:bpMwZSKf" // IDAS 1.13.7+1.21.1 NeoForge (requires Create, Supplementaries, Quark, Integrated API; declared below)
+    localRuntime "maven.modrinth:UNanzCXS:RvfqP9Zb" // MTR - Moog's Temples Reimagined 2.0.4
+    localRuntime "maven.modrinth:OQAgZMH1:PiFoSPXI" // MVS - Moog's Voyager Structures 5.1.3
+    localRuntime "maven.modrinth:1oUDhxuy:wcg4mE4e" // Moog's Structure Lib 3.4.2 NeoForge (required by MTR and MVS)
+    localRuntime "maven.modrinth:o1C1Dkj5:D6aZn0Em" // YUNG's Better Dungeons 5.1.4 NeoForge
+    localRuntime "maven.modrinth:HjmxVlSr:Go3nbneL" // YUNG's Better Mineshafts 5.1.1 NeoForge
+    localRuntime "maven.modrinth:Ua7DFN59:2prKITKh" // YUNG's API 5.1.9 NeoForge (required by Better Dungeons and Better Mineshafts)
+    // Dev-only: Apothic Attributes registers potions sold by clerics (data/minecraft/trades/cleric.json: knowledge, fatigue, levitation, sundering)
+    localRuntime "maven.modrinth:DGaH8Rh0:64fZbLnj" // Apothic Attributes 1.21.1-2.11.0
+    localRuntime "maven.modrinth:tCkE8p2N:B5zbSVlT" // Placebo 1.21.1-9.9.4 (required by Apothic Attributes)
+    // Dev-only: Effect Descriptions (Effect Insights) shows the effect .desc lang entries girltimedata adds/overrides in potion tooltips
+    localRuntime "maven.modrinth:Kw73iLDq:gKgYWwEQ" // Effect Descriptions v21.1.1-1.21.1 NeoForge
+    localRuntime "maven.modrinth:QAGBst4M:kmN5PWk9" // Puzzles Lib 21.1.66 NeoForge (required by Effect Descriptions)
+    // Dev-only: Stackable Potions, so cleric trades selling 3 potions per trade behave as in the pack
+    localRuntime "maven.modrinth:yppxDTPT:jSfL4JQ5" // Stackable Potions 1.0.0 NeoForge 1.21.1
+    // Dev-only: Selfexpression + Slim, to test the selfexpression_slim recipe overrides (Slim recipes use selfexpression:cloth)
+    localRuntime "maven.modrinth:yv3OK08E:rkbv62gk" // Selfexpression 2.22a NeoForge 1.21.1
+    localRuntime "maven.modrinth:QVhoLdVI:nJAQTba3" // Selfexpression: Slim 1.5 NeoForge
+    // Dev-only: EMI, to inspect recipes in dev runs; same version as the pack
+    localRuntime "maven.modrinth:fRiHVvU7:5sIPA1To" // EMI 1.1.24+1.21.1+neoforge
 
     implementation "maven.modrinth:OClpEDe3:GqDtZulf" // VillagerConfig
     implementation "maven.modrinth:EYmZwl2a:wR7V2jPj" // More nuggets
@@ -171,9 +200,9 @@ dependencies {
     compileOnly "top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1:api"
     runtimeOnly "top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1"
 
-    // Testing ZombieHorseLoadFixMixin against the pinned Supplementaries (bug present in 3.7.2-3.9.9)
-    implementation "maven.modrinth:fFEIiSDQ:ALwhbINd" // Supplementaries 1.21.1-3.7.2
-    implementation "maven.modrinth:twkfQtEc:JtfVx8PK" // Moonlight 1.21.1-3.0.22 (required by Supplementaries)
+    // Supplementaries + Moonlight (required by Integrated Villages and IDAS); same versions as the pack
+    implementation "maven.modrinth:fFEIiSDQ:JuYIXjpy" // Supplementaries 1.21.1-4.1.4
+    implementation "maven.modrinth:twkfQtEc:FhoIf5nd" // Moonlight 1.21.1-3.8.5 (required by Supplementaries)
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
@@ -225,6 +254,70 @@ var generateStarterVillages = tasks.register("generateStarterVillages", Sync) {
 }
 sourceSets.main.resources.srcDir generateStarterVillages
 neoForge.ideSyncTask generateStarterVillages
+
+// Lang overrides (overrides/ is girltimedata's always-on, top-of-list resource pack; see OverridePacks.java).
+// Minecraft builds the language table namespace by namespace, in HashMap order (ClientLanguage.loadFrom,
+// MultiPackResourceManager.getNamespaces), and pack order only applies within one namespace's lang file. So a key
+// that another mod also defines in its own assets/<namespace>/lang/ can beat girltimedata's copy whatever the pack
+// order. For every key in overrides/assets/girltimedata/lang/<lang>.json that a jar on the dev runtime classpath also
+// defines in another namespace, this writes a copy to overrides/assets/<that namespace>/lang/<lang>.json, so the
+// override pack's copy is merged last in every namespace. Edit only girltimedata's file.
+// Only mods on the dev runtime classpath are scanned; a collision with a pack-only mod needs that mod added as a
+// localRuntime dependency (or a hand-written file under overrides/assets/<namespace>/lang/).
+def overrideLangDir = file("src/main/resources/overrides/assets/${modId}/lang")
+var generateLangOverrides = tasks.register("generateLangOverrides") {
+    def langFiles = fileTree(overrideLangDir) { include '*.json' }
+    def scanClasspath = configurations.runtimeClasspath
+    def outDir = layout.buildDirectory.dir("generated/sources/langOverrides")
+    def ownNamespace = modId
+    inputs.files(langFiles).withPropertyName('overrideLang')
+    inputs.files(scanClasspath).withPropertyName('scanClasspath')
+    outputs.dir(outDir)
+    doLast {
+        def out = outDir.get().asFile
+        out.deleteDir()
+        out.mkdirs()
+        def slurper = new groovy.json.JsonSlurper()
+        Map<String, Map> ours = [:]
+        langFiles.files.each { f -> ours[f.name] = (Map) slurper.parse(f, 'UTF-8') }
+        // namespace -> lang file name -> key -> our value
+        Map<String, Map<String, TreeMap>> found = [:]
+        scanClasspath.files.findAll { it.isFile() && it.name.endsWith('.jar') }.each { jar ->
+            new java.util.zip.ZipFile(jar).withCloseable { zip ->
+                zip.entries().each { entry ->
+                    def m = entry.name =~ /^assets\/([^\/]+)\/lang\/([^\/]+\.json)$/
+                    if (!m.matches()) return
+                    String ns = m.group(1)
+                    String lang = m.group(2)
+                    if (ns == ownNamespace || !ours.containsKey(lang)) return
+                    def theirs
+                    try {
+                        theirs = slurper.parse(zip.getInputStream(entry), 'UTF-8')
+                    } catch (Exception e) {
+                        logger.warn("generateLangOverrides: skipped ${jar.name}!/${entry.name} (${e.message})")
+                        return
+                    }
+                    if (!(theirs instanceof Map)) return
+                    ours[lang].each { k, v ->
+                        if (theirs.containsKey(k)) {
+                            found.computeIfAbsent(ns) { [:] }.computeIfAbsent(lang) { new TreeMap() }.put(k, v)
+                        }
+                    }
+                }
+            }
+        }
+        found.each { ns, langs ->
+            langs.each { lang, keys ->
+                def f = new File(out, "overrides/assets/${ns}/lang/${lang}")
+                f.parentFile.mkdirs()
+                f.setText(groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(keys)) + '\n', 'UTF-8')
+                logger.lifecycle("generateLangOverrides: ${ns}/lang/${lang}: ${keys.keySet().join(', ')}")
+            }
+        }
+    }
+}
+sourceSets.main.resources.srcDir generateLangOverrides
+neoForge.ideSyncTask generateLangOverrides
 
 // Example configuration to allow publishing using the maven-publish plugin
 publishing {
