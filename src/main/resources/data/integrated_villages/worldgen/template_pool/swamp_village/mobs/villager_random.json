@@ -1,0 +1,31 @@
+{
+  "name": "integrated_villages:swamp_village/mobs/villager_random",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 2,
+      "element": {
+        "projection": "rigid",
+        "element_type": "minecraft:empty_pool_element"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "location": "integrated_villages:swamp_village/mobs/swamp_village_villager",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "integrated_villages:swamp_village/mobs/swamp_village_villager_baby",
+        "processors": "integrated_villages:swamp_village_processor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}
