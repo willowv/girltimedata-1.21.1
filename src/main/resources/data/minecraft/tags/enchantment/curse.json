@@ -1,6 +1,11 @@
 {
     "replace": false,
     "values": [
-        "girltimedata:fragility"
+        "girltimedata:fragility",
+        {
+            "id": "estrogen:uwufy_curse",
+            "required": false
+        },
+        "girltimedata:bulls_eye"
     ]
 }

@@ -1,0 +1,30 @@
+{
+    "description": {
+        "translate": "enchantment.girltimedata.carried_cover"
+    },
+    "supported_items": "#shieldexp:shields",
+    "weight": 2,
+    "max_level": 1,
+    "min_cost": {
+        "base": 30,
+        "per_level_above_first": 0
+    },
+    "max_cost": {
+        "base": 60,
+        "per_level_above_first": 0
+    },
+    "anvil_cost": 4,
+    "slots": [
+        "offhand"
+    ],
+    "effects": {
+        "minecraft:attributes": [
+            {
+                "id": "girltimedata:enchantment.carried_cover",
+                "attribute": "puffish_attributes:ranged_resistance",
+                "amount": 0.2,
+                "operation": "add_multiplied_base"
+            }
+        ]
+    }
+}

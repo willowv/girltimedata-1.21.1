@@ -1,0 +1,30 @@
+{
+    "description": {
+        "translate": "enchantment.girltimedata.bulls_eye"
+    },
+    "supported_items": "#shieldexp:shields",
+    "weight": 1,
+    "max_level": 1,
+    "min_cost": {
+        "base": 25,
+        "per_level_above_first": 0
+    },
+    "max_cost": {
+        "base": 50,
+        "per_level_above_first": 0
+    },
+    "anvil_cost": 8,
+    "slots": [
+        "offhand"
+    ],
+    "effects": {
+        "minecraft:attributes": [
+            {
+                "id": "girltimedata:enchantment.bulls_eye",
+                "attribute": "puffish_attributes:stealth",
+                "amount": -1.0,
+                "operation": "add_multiplied_base"
+            }
+        ]
+    }
+}

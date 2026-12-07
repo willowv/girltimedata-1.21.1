@@ -12,6 +12,7 @@
     "StarterRingPositionsMixin",
     "StarterRingGeneratorMixin",
     "BiomeFacingStructureAccessor"
+    "ShieldEnchantabilityMixin",
   ],
   "injectors": {
     "defaultRequire": 1

@@ -111,6 +111,14 @@ ordering="AFTER"
 side="BOTH"
 
 [[dependencies."${mod_id}"]]
+modId="puffish_attributes"
+type="required"
+reason="Shield enchantments (Endurance, Carried Cover, Curse of the Bull's Eye) use Puffish Attributes attributes."
+versionRange="[0.8.4,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies."${mod_id}"]]
 modId="explorerscompass"
 type="required"
 reason="Needed for Cartographer Trades."

@@ -1,0 +1,9 @@
+{
+    "replace": false,
+    "values": [
+        "girltimedata:endurance",
+        "girltimedata:carried_cover",
+        "girltimedata:bulls_eye",
+        "girltimedata:barrier"
+    ]
+}
