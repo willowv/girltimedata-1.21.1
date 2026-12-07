@@ -1,0 +1,84 @@
+{
+  "name": "integrated_villages:pirate_village/market/market",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall1",
+        "processors": "integrated_villages:mediterranean_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall2",
+        "processors": "integrated_villages:mediterranean_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall3",
+        "processors": "integrated_villages:mediterranean_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall4",
+        "processors": "integrated_villages:mediterranean_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall5",
+        "processors": "integrated_villages:mediterranean_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall6",
+        "processors": "integrated_villages:mediterranean_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall7",
+        "processors": "integrated_villages:mediterranean_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall8",
+        "processors": "integrated_villages:mediterranean_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 8,
+      "element": {
+        "element_type": "minecraft:empty_pool_element"
+      }
+    }
+  ]
+}

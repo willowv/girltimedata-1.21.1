@@ -1,0 +1,75 @@
+{
+  "name": "integrated_villages:tavern_village/market",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/market/tavern_village_market_stall1",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/market/tavern_village_market_stall2",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/market/tavern_village_market_stall3",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/market/tavern_village_market_stall4",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/market/tavern_village_market_stall5",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/market/tavern_village_market_stall6",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:tavern_village/market/tavern_village_market_stall7",
+        "processors": "integrated_villages:tavern_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 7,
+      "element": {
+        "element_type": "minecraft:empty_pool_element"
+      }
+    }
+  ]
+}
