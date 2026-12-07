@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#girltimedata:selfexpression_wearables/head",
+    "#girltimedata:selfexpression_wearables/chest",
+    "#girltimedata:selfexpression_wearables/legs",
+    "#girltimedata:selfexpression_wearables/feet"
+  ]
+}
