@@ -11,7 +11,8 @@
     "PoiManagerExemptionMixin",
     "StarterRingPositionsMixin",
     "StarterRingGeneratorMixin",
-    "BiomeFacingStructureAccessor"
+    "BiomeFacingStructureAccessor",
+    "StructureStartPlantCleanupMixin",
     "ShieldEnchantabilityMixin",
   ],
   "injectors": {
