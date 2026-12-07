@@ -10,22 +10,6 @@
       "never_spawn_more_than_this_many": 2
     },
     {
-      "nbt_piece_name": "integrated_villages:swamp_village/mobs/swamp_village_villager_nitwit",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
-      "nbt_piece_name": "integrated_villages:swamp_village/mobs/swamp_village_villager_guard",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
-      "nbt_piece_name": "integrated_villages:integration/mobs/irons_priest",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
-      "nbt_piece_name": "integrated_villages:swamp_village/mobs/swamp_village_irons_priest",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
       "nbt_piece_name": "integrated_villages:swamp_village/house/swamp_village_house_armorer",
       "never_spawn_more_than_this_many": 1
     },

@@ -23,10 +23,6 @@
       "never_spawn_more_than_this_many": 0
     },
     {
-      "nbt_piece_name": "integrated_villages:integration/mobs/irons_priest",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
       "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_basichouse1",
       "never_spawn_more_than_this_many": 1
     },

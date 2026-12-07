@@ -15,18 +15,6 @@
       "never_spawn_more_than_this_many": 2
     },
     {
-      "nbt_piece_name": "integrated_villages:kutcha_village/mobs/kutcha_village_villager_nitwit",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
-      "nbt_piece_name": "integrated_villages:kutcha_village/mobs/kutcha_village_villager_guard",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
-      "nbt_piece_name": "integrated_villages:integration/mobs/irons_priest",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
       "nbt_piece_name": "integrated_villages:kutcha_village/house/kutcha_village_basichouse2",
       "never_spawn_more_than_this_many": 1
     },

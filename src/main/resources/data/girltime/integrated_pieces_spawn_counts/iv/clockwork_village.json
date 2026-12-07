@@ -28,10 +28,6 @@
       "never_spawn_more_than_this_many": 0
     },
     {
-      "nbt_piece_name": "integrated_villages:integration/mobs/irons_priest",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
       "nbt_piece_name": "integrated_villages:clockwork_village/house/clockwork_village_airship_house1",
       "never_spawn_more_than_this_many": 1
     },

@@ -15,22 +15,6 @@
       "never_spawn_more_than_this_many": 2
     },
     {
-      "nbt_piece_name": "integrated_villages:oasis_village/mobs/oasis_village_villager_nitwit",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
-      "nbt_piece_name": "integrated_villages:oasis_village/mobs/oasis_village_villager_guard",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
-      "nbt_piece_name": "integrated_villages:integration/mobs/irons_priest",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
-      "nbt_piece_name": "integrated_villages:oasis_village/house/oasis_village_tower_small",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
       "nbt_piece_name": "integrated_villages:oasis_village/house/oasis_village_basichouse1",
       "never_spawn_more_than_this_many": 1
     },

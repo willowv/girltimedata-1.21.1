@@ -10,22 +10,6 @@
       "never_spawn_more_than_this_many": 2
     },
     {
-      "nbt_piece_name": "integrated_villages:mediterranean_village/mobs/mediterranean_village_villager_nitwit",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
-      "nbt_piece_name": "integrated_villages:mediterranean_village/mobs/mediterranean_village_villager_guard",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
-      "nbt_piece_name": "integrated_villages:integration/mobs/irons_priest",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
-      "nbt_piece_name": "integrated_villages:mediterranean_village/mobs/mediterranean_village_irons_priest",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
       "nbt_piece_name": "integrated_villages:mediterranean_village/house/mediterranean_village_bakery",
       "never_spawn_more_than_this_many": 1
     },
@@ -55,6 +39,38 @@
     },
     {
       "nbt_piece_name": "integrated_villages:mediterranean_village/house/mediterranean_village_windmill",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall1",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall2",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall3",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall4",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall5",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall6",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall7",
+      "never_spawn_more_than_this_many": 1
+    },
+    {
+      "nbt_piece_name": "integrated_villages:mediterranean_village/market/mediterranean_village_market_stall8",
       "never_spawn_more_than_this_many": 1
     }
   ]
