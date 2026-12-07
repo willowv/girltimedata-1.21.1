@@ -15,22 +15,13 @@
       "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
-        "location": "integrated_villages:cabin_village/house/cabin_village_farmer",
-        "processors": "integrated_villages:cabin_village_processor",
-        "projection": "rigid"
-      }
-    },
-    {
-      "weight": 1,
-      "element": {
-        "element_type": "minecraft:single_pool_element",
         "location": "integrated_villages:cabin_village/house/cabin_village_mason",
         "processors": "integrated_villages:cabin_village_processor",
         "projection": "rigid"
       }
     },
     {
-      "weight": 1000,
+      "weight": 1,
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "integrated_villages:cabin_village/house/cabin_village_cleric",
@@ -97,6 +88,15 @@
       "element": {
         "element_type": "minecraft:single_pool_element",
         "location": "integrated_villages:cabin_village/house/cabin_village_basichouse2",
+        "processors": "integrated_villages:cabin_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:cabin_village/house/cabin_village_butcher",
         "processors": "integrated_villages:cabin_village_processor",
         "projection": "rigid"
       }

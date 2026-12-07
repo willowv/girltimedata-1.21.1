@@ -1,0 +1,24 @@
+{
+  "name": "integrated_villages:cabin_village/cabin_village_villager",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 3,
+      "element": {
+        "location": "integrated_villages:cabin_village/mobs/cabin_village_villager",
+        "processors": "integrated_villages:cabin_village_processor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    },
+    {
+      "weight": 1,
+      "element": {
+        "location": "integrated_villages:cabin_village/mobs/cabin_village_villager_baby",
+        "processors": "integrated_villages:cabin_village_processor",
+        "projection": "rigid",
+        "element_type": "minecraft:single_pool_element"
+      }
+    }
+  ]
+}
