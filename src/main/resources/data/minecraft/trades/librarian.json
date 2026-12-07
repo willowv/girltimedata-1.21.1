@@ -1,4 +1,5 @@
 {
+    "replace": true,
     "tiers": [
         {
             "total_exp_required": 0,
@@ -15,56 +16,74 @@
                                 "type": "minecraft:item",
                                 "name": "estrogen:estrogen_pill",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 2 }
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 2
+                                    }
                                 ]
                             },
                             "trader_experience": 30,
-                            "price_multiplier": 0
+                            "price_multiplier": 0.005
                         },
                         {
                             "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:ink_sac",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
-                                ]
-                            },
-                            "trader_experience": 5,
-                            "price_multiplier": 0.015
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald"
-                            },
-                            "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:paper",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 24 }
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 3
+                                    }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 9
+                                    }
                                 ]
                             },
                             "trader_experience": 5,
-                            "price_multiplier": 0.06
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald"
+                                "name": "minecraft:book"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:book",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 4 }
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 9
+                                    }
                                 ]
                             },
                             "trader_experience": 5,
-                            "price_multiplier": 0.015
+                            "price_multiplier": 0.02
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "waystones:return_scroll"
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 18
+                                    }
+                                ]
+                            },
+                            "trader_experience": 5,
+                            "price_multiplier": 0.045
                         }
                     ]
                 }
@@ -74,135 +93,123 @@
             "total_exp_required": 10,
             "groups": [
                 {
+                    "num_to_select": 3,
+                    "trades": [
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:book",
+                                "functions": [
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:efficiency": 5,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
+                                    {
+                                        "function": "minecraft:reference",
+                                        "name": "girltimedata:sold_by/librarian"
+                                    }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:emerald",
+                                "functions": [
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 16
+                                    }
+                                ]
+                            },
+                            "trader_experience": 60,
+                            "price_multiplier": 0.04
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:book",
+                                "functions": [
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:depth_strider": 3,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
+                                    {
+                                        "function": "minecraft:reference",
+                                        "name": "girltimedata:sold_by/librarian"
+                                    }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:emerald",
+                                "functions": [
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 16
+                                    }
+                                ]
+                            },
+                            "trader_experience": 60,
+                            "price_multiplier": 0.04
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:book",
+                                "functions": [
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:respiration": 3,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
+                                    {
+                                        "function": "minecraft:reference",
+                                        "name": "girltimedata:sold_by/librarian"
+                                    }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:emerald",
+                                "functions": [
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 16
+                                    }
+                                ]
+                            },
+                            "trader_experience": 60,
+                            "price_multiplier": 0.04
+                        }
+                    ]
+                },
+                {
                     "num_to_select": 1,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:book",
-                                "functions": [
-                                    {
-                                        "function":"minecraft:set_enchantments",
-                                        "enchantments": {
-                                            "minecraft:unbreaking": 1
-                                        }
-                                    }
-                                ]
+                                "name": "waystones:blank_scroll"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
-                                ]
-                            },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.015
-                        }
-                    ]
-                },
-                {
-                    "num_to_select": 2,
-                    "trades": [
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:book",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
                                     {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": "#c:entity_defense_enhancements",
-                                        "levels": 6
+                                        "function": "minecraft:set_count",
+                                        "count": 27
                                     }
                                 ]
                             },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
-                                ]
-                            },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.015
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:book",
-                                "functions": [
-                                    {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": "#c:weapon_damage_enhancements",
-                                        "levels": 6
-                                    }
-                                ]
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
-                                ]
-                            },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.015
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:book",
-                                "functions": [
-                                    {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": [
-                                            "minecraft:efficiency",
-                                            "minecraft:fortune",
-                                            "minecraft:silk_touch"
-                                        ],
-                                        "levels": 6
-                                    }
-                                ]
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
-                                ]
-                            },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.015
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:book",
-                                "functions": [
-                                    {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": [
-                                            "minecraft:power",
-                                            "minecraft:flame",
-                                            "minecraft:infinity",
-                                            "minecraft:multishot",
-                                            "minecraft:piercing",
-                                            "minecraft:punch",
-                                            "minecraft:quick_charge"
-                                        ],
-                                        "levels": 6
-                                    }
-                                ]
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
-                                ]
-                            },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.015
+                            "trader_experience": 30,
+                            "price_multiplier": 0.065
                         }
                     ]
                 }
@@ -212,34 +219,6 @@
             "total_exp_required": 70,
             "groups": [
                 {
-                    "num_to_select": 1,
-                    "trades": [
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:book",
-                                "functions": [
-                                    {
-                                        "function":"minecraft:set_enchantments",
-                                        "enchantments": {
-                                            "minecraft:unbreaking": 2
-                                        }
-                                    }
-                                ]
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 14 }
-                                ]
-                            },
-                            "trader_experience": 20,
-                            "price_multiplier": 0.035
-                        }
-                    ]
-                },
-                {
                     "num_to_select": 2,
                     "trades": [
                         {
@@ -248,9 +227,15 @@
                                 "name": "minecraft:book",
                                 "functions": [
                                     {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": "#c:entity_defense_enhancements",
-                                        "levels": 14
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:infinity": 1,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
+                                    {
+                                        "function": "minecraft:reference",
+                                        "name": "girltimedata:sold_by/librarian"
                                     }
                                 ]
                             },
@@ -258,11 +243,14 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 14 }
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 32
+                                    }
                                 ]
                             },
-                            "trader_experience": 20,
-                            "price_multiplier": 0.035
+                            "trader_experience": 80,
+                            "price_multiplier": 0.08
                         },
                         {
                             "result": {
@@ -270,9 +258,15 @@
                                 "name": "minecraft:book",
                                 "functions": [
                                     {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": "#c:weapon_damage_enhancements",
-                                        "levels": 14
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:power": 5,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
+                                    {
+                                        "function": "minecraft:reference",
+                                        "name": "girltimedata:sold_by/librarian"
                                     }
                                 ]
                             },
@@ -280,67 +274,37 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 14 }
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 32
+                                    }
                                 ]
                             },
-                            "trader_experience": 20,
-                            "price_multiplier": 0.035
-                        },
+                            "trader_experience": 80,
+                            "price_multiplier": 0.08
+                        }
+                    ]
+                },
+                {
+                    "num_to_select": 1,
+                    "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:book",
-                                "functions": [
-                                    {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": [
-                                            "minecraft:efficiency",
-                                            "minecraft:fortune",
-                                            "minecraft:silk_touch"
-                                        ],
-                                        "levels": 14
-                                    }
-                                ]
+                                "name": "waystones:warp_scroll"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 14 }
-                                ]
-                            },
-                            "trader_experience": 20,
-                            "price_multiplier": 0.035
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:book",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
                                     {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": [
-                                            "minecraft:power",
-                                            "minecraft:flame",
-                                            "minecraft:infinity",
-                                            "minecraft:multishot",
-                                            "minecraft:piercing",
-                                            "minecraft:punch",
-                                            "minecraft:quick_charge"
-                                        ],
-                                        "levels": 14
+                                        "function": "minecraft:set_count",
+                                        "count": 36
                                     }
                                 ]
                             },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 14 }
-                                ]
-                            },
-                            "trader_experience": 20,
-                            "price_multiplier": 0.035
+                            "trader_experience": 40,
+                            "price_multiplier": 0.09
                         }
                     ]
                 }
@@ -350,34 +314,6 @@
             "total_exp_required": 150,
             "groups": [
                 {
-                    "num_to_select": 1,
-                    "trades": [
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:book",
-                                "functions": [
-                                    {
-                                        "function":"minecraft:set_enchantments",
-                                        "enchantments": {
-                                            "minecraft:unbreaking": 3
-                                        }
-                                    }
-                                ]
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 22 }
-                                ]
-                            },
-                            "trader_experience": 30,
-                            "price_multiplier": 0.05
-                        }
-                    ]
-                },
-                {
                     "num_to_select": 2,
                     "trades": [
                         {
@@ -386,16 +322,15 @@
                                 "name": "minecraft:book",
                                 "functions": [
                                     {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": [
-                                            "minecraft:feather_falling",
-                                            "minecraft:protection",
-                                            "minecraft:respiration",
-                                            "minecraft:depth_strider",
-                                            "minecraft:aqua_affinity",
-                                            "minecraft:thorns"
-                                        ],
-                                        "levels": 22
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:sharpness": 5,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
+                                    {
+                                        "function": "minecraft:reference",
+                                        "name": "girltimedata:sold_by/librarian"
                                     }
                                 ]
                             },
@@ -403,11 +338,14 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 22 }
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 48
+                                    }
                                 ]
                             },
-                            "trader_experience": 30,
-                            "price_multiplier": 0.05
+                            "trader_experience": 100,
+                            "price_multiplier": 0.12
                         },
                         {
                             "result": {
@@ -415,14 +353,15 @@
                                 "name": "minecraft:book",
                                 "functions": [
                                     {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": [
-                                            "minecraft:fire_aspect",
-                                            "minecraft:looting",
-                                            "minecraft:sharpness",
-                                            "minecraft:sweeping_edge"
-                                        ],
-                                        "levels": 22
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "basicweapons:might": 5,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
+                                    {
+                                        "function": "minecraft:reference",
+                                        "name": "girltimedata:sold_by/librarian"
                                     }
                                 ]
                             },
@@ -430,67 +369,37 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 22 }
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 48
+                                    }
                                 ]
                             },
-                            "trader_experience": 30,
-                            "price_multiplier": 0.05
-                        },
+                            "trader_experience": 100,
+                            "price_multiplier": 0.12
+                        }
+                    ]
+                },
+                {
+                    "num_to_select": 1,
+                    "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:book",
-                                "functions": [
-                                    {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": [
-                                            "minecraft:efficiency",
-                                            "minecraft:fortune",
-                                            "minecraft:silk_touch"
-                                        ],
-                                        "levels": 22
-                                    }
-                                ]
+                                "name": "waystones:portal_scroll"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 22 }
-                                ]
-                            },
-                            "trader_experience": 30,
-                            "price_multiplier": 0.05
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:book",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
                                     {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": [
-                                            "minecraft:power",
-                                            "minecraft:flame",
-                                            "minecraft:infinity",
-                                            "minecraft:multishot",
-                                            "minecraft:piercing",
-                                            "minecraft:punch",
-                                            "minecraft:quick_charge"
-                                        ],
-                                        "levels": 22
+                                        "function": "minecraft:set_count",
+                                        "count": 45
                                     }
                                 ]
                             },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 22 }
-                                ]
-                            },
-                            "trader_experience": 30,
-                            "price_multiplier": 0.05
+                            "trader_experience": 50,
+                            "price_multiplier": 0.11
                         }
                     ]
                 }
@@ -500,7 +409,7 @@
             "total_exp_required": 250,
             "groups": [
                 {
-                    "num_to_select": 2,
+                    "num_to_select": 3,
                     "trades": [
                         {
                             "result": {
@@ -508,16 +417,15 @@
                                 "name": "minecraft:book",
                                 "functions": [
                                     {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": [
-                                            "minecraft:feather_falling",
-                                            "minecraft:protection",
-                                            "minecraft:respiration",
-                                            "minecraft:depth_strider",
-                                            "minecraft:aqua_affinity",
-                                            "minecraft:thorns"
-                                        ],
-                                        "levels": 30
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:protection": 4,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
+                                    {
+                                        "function": "minecraft:reference",
+                                        "name": "girltimedata:sold_by/librarian"
                                     }
                                 ]
                             },
@@ -525,10 +433,13 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 30 }
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 64
+                                    }
                                 ]
                             },
-                            "price_multiplier": 0.075
+                            "price_multiplier": 0.16
                         },
                         {
                             "result": {
@@ -536,14 +447,15 @@
                                 "name": "minecraft:book",
                                 "functions": [
                                     {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": [
-                                            "minecraft:fire_aspect",
-                                            "minecraft:looting",
-                                            "minecraft:sharpness",
-                                            "minecraft:sweeping_edge"
-                                        ],
-                                        "levels": 30
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:fortune": 3,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
+                                    {
+                                        "function": "minecraft:reference",
+                                        "name": "girltimedata:sold_by/librarian"
                                     }
                                 ]
                             },
@@ -551,10 +463,13 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 30 }
+                                    {
+                                        "function": "minecraft:set_count",
+                                        "count": 64
+                                    }
                                 ]
                             },
-                            "price_multiplier": 0.075
+                            "price_multiplier": 0.16
                         },
                         {
                             "result": {
@@ -562,53 +477,29 @@
                                 "name": "minecraft:book",
                                 "functions": [
                                     {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": [
-                                            "minecraft:efficiency",
-                                            "minecraft:fortune",
-                                            "minecraft:silk_touch"
-                                        ],
-                                        "levels": 30
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:looting": 3,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
+                                    {
+                                        "function": "minecraft:reference",
+                                        "name": "girltimedata:sold_by/librarian"
                                     }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 30 }
-                                ]
-                            },
-                            "price_multiplier": 0.075
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:book",
                                 "functions": [
                                     {
-                                        "function":"minecraft:enchant_with_levels",
-                                        "options": [
-                                            "minecraft:power",
-                                            "minecraft:flame",
-                                            "minecraft:infinity",
-                                            "minecraft:multishot",
-                                            "minecraft:piercing",
-                                            "minecraft:punch",
-                                            "minecraft:quick_charge"
-                                        ],
-                                        "levels": 30
+                                        "function": "minecraft:set_count",
+                                        "count": 64
                                     }
                                 ]
                             },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 30 }
-                                ]
-                            },
-                            "price_multiplier": 0.075
+                            "price_multiplier": 0.16
                         }
                     ]
                 }

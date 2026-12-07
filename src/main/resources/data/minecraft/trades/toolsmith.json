@@ -41,8 +41,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:stone_shovel",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -60,8 +61,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:stone_pickaxe",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -79,8 +81,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:stone_axe",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -106,7 +109,10 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:flint_and_steel"
+                                "name": "minecraft:flint_and_steel",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -115,7 +121,7 @@
                                     { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 30,
                             "price_multiplier": 0.02
                         },
                         {
@@ -123,9 +129,10 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:golden_shovel",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
                                     { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -135,7 +142,7 @@
                                     { "function": "minecraft:set_count", "count": 29 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 30,
                             "price_multiplier": 0.07
                         },
                         {
@@ -143,9 +150,10 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:golden_pickaxe",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
                                     { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -155,7 +163,7 @@
                                     { "function": "minecraft:set_count", "count": 36 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 30,
                             "price_multiplier": 0.09
                         },
                         {
@@ -163,9 +171,10 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:golden_axe",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
                                     { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -175,7 +184,7 @@
                                     { "function": "minecraft:set_count", "count": 43 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 30,
                             "price_multiplier": 0.105
                         }
                     ]
@@ -193,8 +202,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:iron_shovel",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -204,7 +214,7 @@
                                     { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "trader_experience": 20,
+                            "trader_experience": 40,
                             "price_multiplier": 0.02
                         },
                         {
@@ -212,8 +222,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:iron_pickaxe",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -223,7 +234,7 @@
                                     { "function": "minecraft:set_count", "count": 11 }
                                 ]
                             },
-                            "trader_experience": 20,
+                            "trader_experience": 40,
                             "price_multiplier": 0.025
                         },
                         {
@@ -231,8 +242,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:iron_axe",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -242,7 +254,7 @@
                                     { "function": "minecraft:set_count", "count": 13 }
                                 ]
                             },
-                            "trader_experience": 20,
+                            "trader_experience": 40,
                             "price_multiplier": 0.03
                         }
                     ]
@@ -262,7 +274,7 @@
                                     { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 40,
                             "price_multiplier": 0.065
                         }
                     ]
@@ -280,8 +292,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:iron_shovel",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -291,7 +304,7 @@
                                     { "function": "minecraft:set_count", "count": 13 }
                                 ]
                             },
-                            "trader_experience": 30,
+                            "trader_experience": 50,
                             "price_multiplier": 0.03
                         },
                         {
@@ -299,8 +312,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:iron_pickaxe",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -310,7 +324,7 @@
                                     { "function": "minecraft:set_count", "count": 16 }
                                 ]
                             },
-                            "trader_experience": 30,
+                            "trader_experience": 50,
                             "price_multiplier": 0.04
                         },
                         {
@@ -318,8 +332,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:iron_axe",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -329,7 +344,7 @@
                                     { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 30,
+                            "trader_experience": 50,
                             "price_multiplier": 0.045
                         }
                     ]
@@ -347,8 +362,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:diamond_shovel",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -365,8 +381,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:diamond_pickaxe",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -383,8 +400,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:diamond_axe",
                                 "functions": [
-                                    { "function": "minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function": "minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/toolsmith" }
                                 ]
                             },
                             "cost_a": {

@@ -31,8 +31,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:stone_dagger",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -42,7 +43,7 @@
                                     { "function": "minecraft:set_count", "count": 43 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 5,
                             "price_multiplier": 0.105
                         },
                         {
@@ -50,8 +51,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:stone_hammer",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -69,8 +71,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:stone_club",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -93,8 +96,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:stone_quarterstaff",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -112,8 +116,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:stone_spear",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -131,8 +136,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:stone_glaive",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -160,9 +166,10 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:golden_dagger",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
                                     { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -172,7 +179,7 @@
                                     { "function": "minecraft:set_count", "count": 29 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 30,
                             "price_multiplier": 0.07
                         },
                         {
@@ -180,9 +187,10 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:golden_hammer",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
                                     { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -192,7 +200,7 @@
                                     { "function": "minecraft:set_count", "count": 43 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 60,
                             "price_multiplier": 0.105
                         },
                         {
@@ -200,9 +208,10 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:golden_club",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
                                     { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -212,7 +221,7 @@
                                     { "function": "minecraft:set_count", "count": 37 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 60,
                             "price_multiplier": 0.09
                         }
                     ]
@@ -225,9 +234,10 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:golden_quarterstaff",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
                                     { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -237,7 +247,7 @@
                                     { "function": "minecraft:set_count", "count": 35 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 60,
                             "price_multiplier": 0.085
                         },
                         {
@@ -245,9 +255,10 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:golden_spear",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
                                     { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -257,7 +268,7 @@
                                     { "function": "minecraft:set_count", "count": 29 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 60,
                             "price_multiplier": 0.07
                         },
                         {
@@ -265,9 +276,10 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:golden_glaive",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
                                     { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -277,7 +289,7 @@
                                     { "function": "minecraft:set_count", "count": 43 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 60,
                             "price_multiplier": 0.105
                         }
                     ]
@@ -295,8 +307,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:iron_dagger",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -306,7 +319,7 @@
                                     { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 40,
                             "price_multiplier": 0.02
                         },
                         {
@@ -314,8 +327,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:iron_hammer",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -325,7 +339,7 @@
                                     { "function": "minecraft:set_count", "count": 13 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 80,
                             "price_multiplier": 0.03
                         },
                         {
@@ -333,8 +347,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:iron_club",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -344,7 +359,7 @@
                                     { "function": "minecraft:set_count", "count": 12 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 80,
                             "price_multiplier": 0.03
                         }
                     ]
@@ -357,8 +372,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:iron_quarterstaff",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -368,7 +384,7 @@
                                     { "function": "minecraft:set_count", "count": 11 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 80,
                             "price_multiplier": 0.025
                         },
                         {
@@ -376,8 +392,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:iron_spear",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -387,7 +404,7 @@
                                     { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 80,
                             "price_multiplier": 0.02
                         },
                         {
@@ -395,8 +412,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:iron_glaive",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -406,7 +424,7 @@
                                     { "function": "minecraft:set_count", "count": 13 }
                                 ]
                             },
-                            "trader_experience": 10,
+                            "trader_experience": 80,
                             "price_multiplier": 0.03
                         }
                     ]
@@ -424,8 +442,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:iron_dagger",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -435,7 +454,7 @@
                                     { "function": "minecraft:set_count", "count": 13 }
                                 ]
                             },
-                            "trader_experience": 30,
+                            "trader_experience": 50,
                             "price_multiplier": 0.03
                         },
                         {
@@ -443,8 +462,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:iron_hammer",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -454,7 +474,7 @@
                                     { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 30,
+                            "trader_experience": 100,
                             "price_multiplier": 0.045
                         },
                         {
@@ -462,8 +482,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:iron_club",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -473,7 +494,7 @@
                                     { "function": "minecraft:set_count", "count": 16 }
                                 ]
                             },
-                            "trader_experience": 30,
+                            "trader_experience": 100,
                             "price_multiplier": 0.04
                         }
                     ]
@@ -486,8 +507,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:iron_quarterstaff",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -497,7 +519,7 @@
                                     { "function": "minecraft:set_count", "count": 15 }
                                 ]
                             },
-                            "trader_experience": 30,
+                            "trader_experience": 100,
                             "price_multiplier": 0.035
                         },
                         {
@@ -505,8 +527,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:iron_spear",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -516,7 +539,7 @@
                                     { "function": "minecraft:set_count", "count": 13 }
                                 ]
                             },
-                            "trader_experience": 30,
+                            "trader_experience": 100,
                             "price_multiplier": 0.03
                         },
                         {
@@ -524,8 +547,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:iron_glaive",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -535,7 +559,7 @@
                                     { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 30,
+                            "trader_experience": 100,
                             "price_multiplier": 0.045
                         }
                     ]
@@ -553,8 +577,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:diamond_dagger",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -564,7 +589,6 @@
                                     { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "trader_experience": 10,
                             "price_multiplier": 0.02
                         },
                         {
@@ -572,8 +596,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:diamond_hammer",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -583,7 +608,6 @@
                                     { "function": "minecraft:set_count", "count": 13 }
                                 ]
                             },
-                            "trader_experience": 10,
                             "price_multiplier": 0.03
                         },
                         {
@@ -591,8 +615,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:diamond_club",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -602,7 +627,6 @@
                                     { "function": "minecraft:set_count", "count": 11 }
                                 ]
                             },
-                            "trader_experience": 10,
                             "price_multiplier": 0.025
                         }
                     ]
@@ -615,8 +639,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:diamond_quarterstaff",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -626,7 +651,6 @@
                                     { "function": "minecraft:set_count", "count": 10 }
                                 ]
                             },
-                            "trader_experience": 10,
                             "price_multiplier": 0.025
                         },
                         {
@@ -634,8 +658,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:diamond_spear",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -645,7 +670,6 @@
                                     { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "trader_experience": 10,
                             "price_multiplier": 0.02
                         },
                         {
@@ -653,8 +677,9 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:diamond_glaive",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
                             "cost_a": {
@@ -664,7 +689,6 @@
                                     { "function": "minecraft:set_count", "count": 13 }
                                 ]
                             },
-                            "trader_experience": 10,
                             "price_multiplier": 0.03
                         }
                     ]

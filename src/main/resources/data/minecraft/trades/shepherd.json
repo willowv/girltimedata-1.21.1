@@ -5,7 +5,7 @@
             "total_exp_required": 0,
             "groups": [
                 {
-                    "num_to_select": 6,
+                    "num_to_select": 7,
                     "trades": [
                         {
                             "result": {
@@ -20,12 +20,15 @@
                                 ]
                             },
                             "trader_experience": 30,
-                            "price_multiplier": 0
+                            "price_multiplier": 0.005
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:shears"
+                                "name": "minecraft:shears",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/shepherd" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -35,30 +38,30 @@
                                 ]
                             },
                             "trader_experience": 5,
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.045
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
                                 "name": "minecraft:white_wool",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 4 }
+                                    { "function": "minecraft:set_count", "count": 16 }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
                             "trader_experience": 5,
-                            "price_multiplier": 0.025
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:gray_wool",
+                                "name": "minecraft:white_dye",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 4 }
                                 ]
@@ -67,16 +70,16 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
                             "trader_experience": 5,
-                            "price_multiplier": 0.025
+                            "price_multiplier": 0.045
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:brown_wool",
+                                "name": "minecraft:light_gray_dye",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 4 }
                                 ]
@@ -85,16 +88,16 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
                             "trader_experience": 5,
-                            "price_multiplier": 0.025
+                            "price_multiplier": 0.045
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:black_wool",
+                                "name": "minecraft:gray_dye",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 4 }
                                 ]
@@ -103,11 +106,29 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
                             "trader_experience": 5,
-                            "price_multiplier": 0.025
+                            "price_multiplier": 0.045
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:black_dye",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 4 }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 5,
+                            "price_multiplier": 0.045
                         }
                     ]
                 }
@@ -117,43 +138,79 @@
             "total_exp_required": 10,
             "groups": [
                 {
-                    "num_to_select": 3,
+                    "num_to_select": 4,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "more_nuggets:emerald_nugget",
+                                "name": "minecraft:brown_dye",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
+                                    { "function": "minecraft:set_count", "count": 4 }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:light_blue_dye",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "trader_experience": 30,
+                            "price_multiplier": 0.045
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "more_nuggets:emerald_nugget",
+                                "name": "minecraft:red_dye",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 6 }
+                                    { "function": "minecraft:set_count", "count": 4 }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:pink_dye",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "trader_experience": 30,
+                            "price_multiplier": 0.045
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:orange_dye",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 4 }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 30,
+                            "price_multiplier": 0.045
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:yellow_dye",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 4 }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 30,
+                            "price_multiplier": 0.045
                         }
                     ]
                 }
@@ -163,12 +220,12 @@
             "total_exp_required": 70,
             "groups": [
                 {
-                    "num_to_select": 2,
+                    "num_to_select": 4,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:light_blue_wool",
+                                "name": "minecraft:lime_dye",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 4 }
                                 ]
@@ -177,16 +234,16 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "trader_experience": 40,
+                            "price_multiplier": 0.045
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:pink_wool",
+                                "name": "minecraft:green_dye",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 4 }
                                 ]
@@ -195,11 +252,47 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "trader_experience": 40,
+                            "price_multiplier": 0.045
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:cyan_dye",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 4 }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 40,
+                            "price_multiplier": 0.045
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:light_blue_dye",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 4 }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 40,
+                            "price_multiplier": 0.045
                         }
                     ]
                 }
@@ -209,13 +302,129 @@
             "total_exp_required": 150,
             "groups": [
                 {
-                    "num_to_select": 2,
+                    "num_to_select": 4,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
+                                "name": "minecraft:blue_dye",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 4 }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 50,
+                            "price_multiplier": 0.045
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:purple_dye",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 4 }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 50,
+                            "price_multiplier": 0.045
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:magenta_dye",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 4 }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 50,
+                            "price_multiplier": 0.045
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:pink_dye",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 4 }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 50,
+                            "price_multiplier": 0.045
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "total_exp_required": 250,
+            "groups": [
+                {
+                    "num_to_select": 3,
+                    "trades": [
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:armor_stand",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/shepherd" }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:emerald",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 9 }
+                                ]
+                            },
+                            "price_multiplier": 0.02
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "dummmmmmy:target_dummy",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/shepherd" }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:emerald",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 11 }
+                                ]
+                            },
+                            "price_multiplier": 0.025
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
                                 "name": "naturescompass:naturescompass",
-                                "functions":[
+                                "functions": [
                                     {
                                         "function": "minecraft:set_name",
                                         "mode": "replace_all",
@@ -240,7 +449,8 @@
                                                 "italic": true
                                             }
                                         ]
-                                    }
+                                    },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/shepherd" }
                                 ]
                             },
                             "cost_a": {
@@ -252,49 +462,7 @@
                             },
                             "trader_experience": 0,
                             "max_uses": 1,
-                            "price_multiplier": 0.05
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 4 }
-                                ]
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "estrogen:moth_fuzz",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
-                                ]
-                            },
-                            "trader_experience": 100,
-                            "price_multiplier": 0.025
-                        }
-                    ]
-                }
-            ]
-        },
-        {
-            "total_exp_required": 250,
-            "groups": [
-                {
-                    "num_to_select": 1,
-                    "trades": [
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "estrogen:moth_fuzz"
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "more_nuggets:emerald_nugget",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 18 }
-                                ]
-                            },
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.055
                         }
                     ]
                 }

@@ -1,0 +1,29 @@
+{
+    "function": "minecraft:set_lore",
+    "mode": "append",
+    "entity": "this",
+    "lore": [
+        {
+            "text": "",
+            "color": "gray",
+            "italic": false,
+            "extra": [
+                {
+                    "text": "Sold to you by "
+                },
+                {
+                    "selector": "@s"
+                },
+                {
+                    "text": " the "
+                },
+                {
+                    "translate": "entity.minecraft.villager.shepherd"
+                },
+                {
+                    "text": "."
+                }
+            ]
+        }
+    ]
+}

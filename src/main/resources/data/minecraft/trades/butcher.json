@@ -19,7 +19,7 @@
                                 ]
                             },
                             "trader_experience": 30,
-                            "price_multiplier": 0
+                            "price_multiplier": 0.005
                         }
                     ]
                 },
@@ -39,7 +39,7 @@
                                 ]
                             },
                             "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
@@ -54,7 +54,7 @@
                                 ]
                             },
                             "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
@@ -69,7 +69,7 @@
                                 ]
                             },
                             "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
@@ -84,7 +84,7 @@
                                 ]
                             },
                             "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
@@ -99,7 +99,7 @@
                                 ]
                             },
                             "trader_experience": 10,
-                            "price_multiplier": 0.025
+                            "price_multiplier": 0.03
                         }
                     ]
                 }
@@ -124,7 +124,7 @@
                                 ]
                             },
                             "trader_experience": 60,
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.045
                         },
                         {
                             "result": {
@@ -139,7 +139,7 @@
                                 ]
                             },
                             "trader_experience": 60,
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.045
                         }
                     ]
                 }
@@ -164,7 +164,7 @@
                                 ]
                             },
                             "trader_experience": 80,
-                            "price_multiplier": 0.06
+                            "price_multiplier": 0.065
                         },
                         {
                             "result": {
@@ -179,7 +179,7 @@
                                 ]
                             },
                             "trader_experience": 80,
-                            "price_multiplier": 0.06
+                            "price_multiplier": 0.065
                         }
                     ]
                 }
@@ -204,7 +204,7 @@
                                 ]
                             },
                             "trader_experience": 100,
-                            "price_multiplier": 0.075
+                            "price_multiplier": 0.09
                         },
                         {
                             "result": {
@@ -219,7 +219,7 @@
                                 ]
                             },
                             "trader_experience": 100,
-                            "price_multiplier": 0.06
+                            "price_multiplier": 0.065
                         }
                     ]
                 }

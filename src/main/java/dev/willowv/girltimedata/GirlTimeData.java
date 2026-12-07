@@ -19,5 +19,7 @@ public final class GirlTimeData {
         DecorativePoi.PROCESSORS.register(modBus);
         // Trade-only potions sold by clerics (glowing, blindness, nausea + long variants).
         GirlTimePotions.POTIONS.register(modBus);
+        // girltimedata:currency_value item data map (trade currency exchange).
+        modBus.addListener(CurrencyValues::register);
     }
 }

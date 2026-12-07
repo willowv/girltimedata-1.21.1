@@ -4,7 +4,7 @@
             "total_exp_required": 0,
             "groups": [
                 {
-                    "num_to_select": 4,
+                    "num_to_select": 3,
                     "trades": [
                         {
                             "result": {
@@ -24,43 +24,70 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
+                                "name": "minecraft:bow",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/fletcher" }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 4 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:stick",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 16 }
-                                ]
-                            },
-                            "trader_experience": 1,
-                            "price_multiplier": 0.04
+                            "trader_experience": 5,
+                            "price_multiplier": 0.065
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:flint"
+                                "name": "minecraft:crossbow",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/fletcher" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:gravel"
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 36 }
+                                ]
                             },
-                            "cost_b": {
+                            "trader_experience": 5,
+                            "price_multiplier": 0.09
+                        }
+                    ]
+                },
+                {
+                    "num_to_select": 2,
+                    "trades": [
+                        {
+                            "result": {
                                 "type": "minecraft:item",
-                                "name": "more_nuggets:emerald_nugget"
+                                "name": "minecraft:tipped_arrow",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 16 },
+                                    { "function": "minecraft:set_potion", "id": "minecraft:healing" }
+                                ]
                             },
-                            "trader_experience": 1,
-                            "price_multiplier": 0
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 9 }
+                                ]
+                            },
+                            "trader_experience": 5,
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:arrow",
+                                "name": "minecraft:tipped_arrow",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 16 }
+                                    { "function": "minecraft:set_count", "count": 16 },
+                                    { "function": "minecraft:set_potion", "id": "minecraft:harming" }
                                 ]
                             },
                             "cost_a": {
@@ -74,30 +101,6 @@
                             "price_multiplier": 0.02
                         }
                     ]
-                },
-                {
-                    "num_to_select": 1,
-                    "trades": [
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:bow",
-                                "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
-                                ]
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 18 }
-                                ]
-                            },
-                            "trader_experience": 5,
-                            "price_multiplier": 0.045
-                        }
-                    ]
                 }
             ]
         },
@@ -105,49 +108,45 @@
             "total_exp_required": 10,
             "groups": [
                 {
-                    "num_to_select": 1,
+                    "num_to_select": 2,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:crossbow",
+                                "name": "minecraft:tipped_arrow",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
-                                ]
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:emerald",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 21 }
-                                ]
-                            },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.05
-                        }
-                    ]
-                },
-                {
-                    "num_to_select": 1,
-                    "trades": [
-                        {
-                            "result": {
-                                "type": "minecraft:item",
-                                "name": "minecraft:spectral_arrow",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 16 }
+                                    { "function": "minecraft:set_count", "count": 16 },
+                                    { "function": "minecraft:set_potion", "id": "girltimedata:long_blindness" }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 14 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.035
+                            "trader_experience": 30,
+                            "price_multiplier": 0.045
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:tipped_arrow",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 16 },
+                                    { "function": "minecraft:set_potion", "id": "minecraft:long_slowness" }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 9 }
+                                ]
+                            },
+                            "trader_experience": 30,
+                            "price_multiplier": 0.02
                         }
                     ]
                 }
@@ -165,30 +164,18 @@
                                 "name": "minecraft:tipped_arrow",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 16 },
-                                    { "function": "minecraft:set_potion", "id": "minecraft:healing" },
-                                    {
-                                        "function": "minecraft:set_lore",
-                                        "mode": "append",
-                                        "entity": "this",
-                                        "lore": [
-                                            {
-                                                "text": "These arrows are extra effective against the undead, and not very effective against the living.",
-                                                "color": "gray",
-                                                "italic": true
-                                            }
-                                        ]
-                                    }
+                                    { "function": "minecraft:set_potion", "id": "girltimedata:long_bleeding" }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.02
+                            "trader_experience": 40,
+                            "price_multiplier": 0.045
                         },
                         {
                             "result": {
@@ -196,30 +183,18 @@
                                 "name": "minecraft:tipped_arrow",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 16 },
-                                    { "function": "minecraft:set_potion", "id": "minecraft:harming" },
-                                    {
-                                        "function": "minecraft:set_lore",
-                                        "mode": "append",
-                                        "entity": "this",
-                                        "lore": [
-                                            {
-                                                "text": "These arrows are extra effective against the living, and not very effective against the undead.",
-                                                "color": "gray",
-                                                "italic": true
-                                            }
-                                        ]
-                                    }
+                                    { "function": "minecraft:set_potion", "id": "apothic_attributes:wither" }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.02
+                            "trader_experience": 40,
+                            "price_multiplier": 0.045
                         }
                     ]
                 }
@@ -237,30 +212,18 @@
                                 "name": "minecraft:tipped_arrow",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 16 },
-                                    { "function": "minecraft:set_potion", "id": "minecraft:slowness" },
-                                    {
-                                        "function": "minecraft:set_lore",
-                                        "mode": "append",
-                                        "entity": "this",
-                                        "lore": [
-                                            {
-                                                "text": "These arrows slow enemies, buying you time to escape.",
-                                                "color": "gray",
-                                                "italic": true
-                                            }
-                                        ]
-                                    }
+                                    { "function": "minecraft:set_potion", "id": "apothic_attributes:long_sundering" }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.02
+                            "trader_experience": 50,
+                            "price_multiplier": 0.045
                         },
                         {
                             "result": {
@@ -268,30 +231,18 @@
                                 "name": "minecraft:tipped_arrow",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 16 },
-                                    { "function": "minecraft:set_potion", "id": "minecraft:weakness" },
-                                    {
-                                        "function": "minecraft:set_lore",
-                                        "mode": "append",
-                                        "entity": "this",
-                                        "lore": [
-                                            {
-                                                "text": "These arrows sap the strength of their target.",
-                                                "color": "gray",
-                                                "italic": true
-                                            }
-                                        ]
-                                    }
+                                    { "function": "minecraft:set_potion", "id": "girltimedata:long_nausea" }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 8 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "trader_experience": 10,
-                            "price_multiplier": 0.02
+                            "trader_experience": 50,
+                            "price_multiplier": 0.045
                         }
                     ]
                 }
@@ -309,29 +260,18 @@
                                 "name": "minecraft:tipped_arrow",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 16 },
-                                    { "function": "minecraft:set_potion", "id": "minecraft:strong_healing" },
-                                    {
-                                        "function": "minecraft:set_lore",
-                                        "mode": "append",
-                                        "entity": "this",
-                                        "lore": [
-                                            {
-                                                "text": "These arrows are extremely effective against the undead, and not very effective against the living.",
-                                                "color": "gray",
-                                                "italic": true
-                                            }
-                                        ]
-                                    }
+                                    { "function": "minecraft:set_potion", "id": "minecraft:strong_healing" }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 16 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "price_multiplier": 0.04
+                            "trader_experience": 30,
+                            "price_multiplier": 0.065
                         },
                         {
                             "result": {
@@ -339,29 +279,18 @@
                                 "name": "minecraft:tipped_arrow",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 16 },
-                                    { "function": "minecraft:set_potion", "id": "minecraft:strong_harming" },
-                                    {
-                                        "function": "minecraft:set_lore",
-                                        "mode": "append",
-                                        "entity": "this",
-                                        "lore": [
-                                            {
-                                                "text": "These arrows are extremely effective against the living, and not very effective against the undead.",
-                                                "color": "gray",
-                                                "italic": true
-                                            }
-                                        ]
-                                    }
+                                    { "function": "minecraft:set_potion", "id": "minecraft:strong_harming" }
                                 ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 16 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "price_multiplier": 0.04
+                            "trader_experience": 30,
+                            "price_multiplier": 0.065
                         }
                     ]
                 }

@@ -18,7 +18,7 @@
                                     { "function": "minecraft:set_count", "count": 2 }
                                 ]
                             },
-                            "price_multiplier": 0
+                            "price_multiplier": 0.005
                         },
                         {
                             "result": {
@@ -27,12 +27,12 @@
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 4 }
+                                    { "function": "minecraft:set_count", "count": 36 }
                                 ]
                             },
-                            "price_multiplier": 0.035
+                            "price_multiplier": 0.09
                         },
                         {
                             "result": {
@@ -41,12 +41,12 @@
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 5 }
+                                    { "function": "minecraft:set_count", "count": 45 }
                                 ]
                             },
-                            "price_multiplier": 0.035
+                            "price_multiplier": 0.11
                         }
                     ]
                 },
@@ -56,166 +56,199 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_far"
+                                "name": "minecraft:music_disc_far",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 2 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.045,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_relic"
+                                "name": "minecraft:music_disc_relic",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 3 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.065,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_mall"
+                                "name": "minecraft:music_disc_mall",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 2 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.045,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_blocks"
+                                "name": "minecraft:music_disc_blocks",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 3 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.065,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_strad"
+                                "name": "minecraft:music_disc_strad",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 4 }
+                                    { "function": "minecraft:set_count", "count": 36 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.09,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_chirp"
+                                "name": "minecraft:music_disc_chirp",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 3 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.065,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_13"
+                                "name": "minecraft:music_disc_13",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 1 }
+                                    { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.02,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_11"
+                                "name": "minecraft:music_disc_11",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 1 }
+                                    { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.02,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_wait"
+                                "name": "minecraft:music_disc_wait",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 3 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.065,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_5"
+                                "name": "minecraft:music_disc_5",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 1 }
+                                    { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.02,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_otherside"
+                                "name": "minecraft:music_disc_otherside",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 3 }
+                                    { "function": "minecraft:set_count", "count": 27 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.065,
                             "max_uses": 1
                         }
                     ]
@@ -226,121 +259,145 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_cat"
+                                "name": "minecraft:music_disc_cat",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 5 }
+                                    { "function": "minecraft:set_count", "count": 45 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.11,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_mellohi"
+                                "name": "minecraft:music_disc_mellohi",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 5 }
+                                    { "function": "minecraft:set_count", "count": 45 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.11,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_stal"
+                                "name": "minecraft:music_disc_stal",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 5 }
+                                    { "function": "minecraft:set_count", "count": 45 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.11,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_ward"
+                                "name": "minecraft:music_disc_ward",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 5 }
+                                    { "function": "minecraft:set_count", "count": 45 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.11,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_pigstep"
+                                "name": "minecraft:music_disc_pigstep",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 5 }
+                                    { "function": "minecraft:set_count", "count": 45 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.11,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_precipice"
+                                "name": "minecraft:music_disc_precipice",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 5 }
+                                    { "function": "minecraft:set_count", "count": 45 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.11,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_creator"
+                                "name": "minecraft:music_disc_creator",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 5 }
+                                    { "function": "minecraft:set_count", "count": 45 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.11,
                             "max_uses": 1
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:music_disc_creator_music_box"
+                                "name": "minecraft:music_disc_creator_music_box",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/wanderingtrader" }
+                                ]
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 5 }
+                                    { "function": "minecraft:set_count", "count": 45 }
                                 ]
                             },
-                            "price_multiplier": 0,
+                            "price_multiplier": 0.11,
                             "max_uses": 1
                         }
                     ]

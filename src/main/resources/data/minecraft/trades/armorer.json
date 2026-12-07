@@ -26,8 +26,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:leather_helmet",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -45,8 +46,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:leather_chestplate",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -64,8 +66,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:leather_leggings",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -83,8 +86,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:leather_boots",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -102,8 +106,9 @@
                                 "type": "minecraft:item",
                                 "name": "shieldexp:wooden_shield",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -131,8 +136,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:golden_helmet",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -150,8 +156,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:golden_chestplate",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -169,8 +176,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:golden_leggings",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -188,8 +196,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:golden_boots",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -207,9 +216,10 @@
                                 "type": "minecraft:item",
                                 "name": "shieldexp:golden_shield",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
                                     { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -237,8 +247,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:chainmail_helmet",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 26 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 26, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -256,8 +267,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:chainmail_chestplate",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 26 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 26, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -275,8 +287,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:chainmail_leggings",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 26 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 26, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -294,8 +307,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:chainmail_boots",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 26 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 26, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -323,8 +337,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:iron_helmet",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -342,8 +357,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:iron_chestplate",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -361,8 +377,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:iron_leggings",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -380,8 +397,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:iron_boots",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -399,8 +417,9 @@
                                 "type": "minecraft:item",
                                 "name": "shieldexp:iron_shield",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -428,8 +447,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:diamond_helmet",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -446,8 +466,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:diamond_chestplate",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -464,8 +485,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:diamond_leggings",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -482,8 +504,9 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:diamond_boots",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
@@ -500,8 +523,9 @@
                                 "type": "minecraft:item",
                                 "name": "shieldexp:diamond_shield",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30 },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" }
+                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
                             "cost_a": {
