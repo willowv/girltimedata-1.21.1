@@ -172,6 +172,14 @@ dependencies {
     // Dev-only: EMI, to inspect recipes in dev runs; same version as the pack
     localRuntime "maven.modrinth:fRiHVvU7:5sIPA1To" // EMI 1.1.24+1.21.1+neoforge
 
+    // VillagerConfig's librarian/shepherd trade files reference these mods' items
+    localRuntime "maven.modrinth:LOpKHB2A:sE6fMBGR" // Waystones 21.1.47+neoforge-1.21.1
+    localRuntime "maven.modrinth:MBAkmtvl:gMedgtzL" // Balm 21.0.67+neoforge-1.21.1 (required by Waystones)
+    localRuntime "maven.modrinth:Adega8YN:DldwQTMc" // MmmMmmMmmMmm (dummmmmmy) 1.21-2.1.2 NeoForge (requires Moonlight, declared below)
+    // girltime:*_decree advancement loot tables reference bountiful:decree / bountiful:decree_data
+    localRuntime "maven.modrinth:BpwWFOVM:swTb6NU9" // Bountiful 8.0.0-beta.2 NeoForge (requires Kotlin for Forge, declared below)
+    localRuntime "maven.modrinth:zfbCkvdZ:rCSmCZpX" // Kambrik 8.0.0-beta.2 NeoForge (required by Bountiful)
+
     implementation "maven.modrinth:OClpEDe3:GqDtZulf" // VillagerConfig
     implementation "maven.modrinth:EYmZwl2a:wR7V2jPj" // More nuggets
     implementation "maven.modrinth:rlloIFEV:JrOhWsXk" // trav backpack
