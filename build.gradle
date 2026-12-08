@@ -1,3 +1,7 @@
+import groovy.json.JsonOutput
+import groovy.json.JsonSlurper
+import java.util.zip.ZipFile
+
 plugins {
     id 'java-library'
     id 'maven-publish'
@@ -240,7 +244,7 @@ neoForge.ideSyncTask generateModMetadata
 
 // Starter villages (girltime:starter/<name>) are generated from girltimedata's Integrated Villages structure
 // overrides, so both stay in sync; only the structure sets differ. The starter airship is hand-written.
-def starterVillages = ['cabin_village', 'clockwork_village', 'kutcha_village', 'mangrove_village', 'marketstead_village',
+List<String> starterVillages = ['cabin_village', 'clockwork_village', 'kutcha_village', 'mangrove_village', 'marketstead_village',
                        'mediterranean_village', 'minka_village', 'mossy_mounds', 'oasis_village',
                        'pirate_village', 'sunken_village', 'tavern_village']
 var generateStarterVillages = tasks.register("generateStarterVillages", Sync) {
@@ -248,12 +252,12 @@ var generateStarterVillages = tasks.register("generateStarterVillages", Sync) {
     includeEmptyDirs = false
     // Structures: integrated_villages:[quark/]<name> -> girltime:starter/<name>
     from("src/main/resources/data/integrated_villages/worldgen/structure") {
-        include starterVillages.collect { it == 'minka_village' ? "quark/${it}.json" : "${it}.json" }
+        include starterVillages.collect { (it == 'minka_village' ? 'quark/' : '') + it + '.json' }
         eachFile { path = "data/girltime/worldgen/structure/starter/${name}" }
     }
     // Spawn counts: retarget the IV file at the starter structure; piece names stay the same.
     from("src/main/resources/data/girltime/integrated_pieces_spawn_counts/iv") {
-        include starterVillages.collect { "${it}.json" }
+        include starterVillages.collect { it + '.json' }
         eachFile { path = "data/girltime/integrated_pieces_spawn_counts/starter/${name}" }
         filter { String line ->
             line.replaceAll(/("target_structure"\s*:\s*")integrated_villages:(?:quark\/)?/, '$1girltime:starter/')
@@ -286,13 +290,13 @@ var generateLangOverrides = tasks.register("generateLangOverrides") {
         def out = outDir.get().asFile
         out.deleteDir()
         out.mkdirs()
-        def slurper = new groovy.json.JsonSlurper()
+        def slurper = new JsonSlurper()
         Map<String, Map> ours = [:]
         langFiles.files.each { f -> ours[f.name] = (Map) slurper.parse(f, 'UTF-8') }
         // namespace -> lang file name -> key -> our value
         Map<String, Map<String, TreeMap>> found = [:]
         scanClasspath.files.findAll { it.isFile() && it.name.endsWith('.jar') }.each { jar ->
-            new java.util.zip.ZipFile(jar).withCloseable { zip ->
+            new ZipFile(jar).withCloseable { zip ->
                 zip.entries().each { entry ->
                     def m = entry.name =~ /^assets\/([^\/]+)\/lang\/([^\/]+\.json)$/
                     if (!m.matches()) return
@@ -307,11 +311,9 @@ var generateLangOverrides = tasks.register("generateLangOverrides") {
                         return
                     }
                     if (!(theirs instanceof Map)) return
-                    ours[lang].each { k, v ->
-                        if (theirs.containsKey(k)) {
-                            found.computeIfAbsent(ns) { [:] }.computeIfAbsent(lang) { new TreeMap() }.put(k, v)
-                        }
-                    }
+                    Map shared = ours[lang].findAll { k, v -> theirs.containsKey(k) }
+                    if (!shared) return
+                    found.computeIfAbsent(ns) { [:] }.computeIfAbsent(lang) { new TreeMap() }.putAll(shared)
                 }
             }
         }
@@ -319,7 +321,7 @@ var generateLangOverrides = tasks.register("generateLangOverrides") {
             langs.each { lang, keys ->
                 def f = new File(out, "overrides/assets/${ns}/lang/${lang}")
                 f.parentFile.mkdirs()
-                f.setText(groovy.json.JsonOutput.prettyPrint(groovy.json.JsonOutput.toJson(keys)) + '\n', 'UTF-8')
+                f.setText(JsonOutput.prettyPrint(JsonOutput.toJson(keys)) + '\n', 'UTF-8')
                 logger.lifecycle("generateLangOverrides: ${ns}/lang/${lang}: ${keys.keySet().join(', ')}")
             }
         }
@@ -337,7 +339,7 @@ publishing {
     }
     repositories {
         maven {
-            url "file://${project.projectDir}/repo"
+            url = "file://${project.projectDir}/repo"
         }
     }
 }
