@@ -1,5 +1,6 @@
 package dev.willowv.girltimedata;
 
+import dev.willowv.girltimedata.item.StackSizes;
 import dev.willowv.girltimedata.poi.DecorativePoi;
 import dev.willowv.girltimedata.potion.GirlTimePotions;
 import dev.willowv.girltimedata.trade.CurrencyValues;
@@ -21,5 +22,7 @@ public final class GirlTimeData {
         GirlTimePotions.POTIONS.register(modBus);
         // girltimedata:currency_value item data map (trade currency exchange).
         modBus.addListener(CurrencyValues::register);
+        // Default item component tweaks (snowballs stack to 64).
+        modBus.addListener(StackSizes::modifyComponents);
     }
 }
