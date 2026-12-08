@@ -17,5 +17,19 @@
         <Logger name="VillagerConfig" level="debug" additivity="false">
             <AppenderRef ref="SysOut"/>
         </Logger>
+        <!-- GameTest summary ("N GAME TESTS COMPLETE", "All N required tests passed") -->
+        <Logger name="net.minecraft.gametest" level="info" additivity="false">
+            <AppenderRef ref="SysOut"/>
+        </Logger>
+        <!-- Worldgen: Integrated API/Villages, Integrated Patches, Structurify (WARN+) -->
+        <Logger name="com.craisinlord" level="warn" additivity="false">
+            <AppenderRef ref="SysOut"/>
+        </Logger>
+        <Logger name="integratedpatches" level="warn" additivity="false">
+            <AppenderRef ref="SysOut"/>
+        </Logger>
+        <Logger name="structurify" level="warn" additivity="false">
+            <AppenderRef ref="SysOut"/>
+        </Logger>
     </Loggers>
 </Configuration>
