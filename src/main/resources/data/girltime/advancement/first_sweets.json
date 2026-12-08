@@ -1,0 +1,33 @@
+{
+  "parent": "girltime:root",
+  "display": {
+    "icon": {
+      "id": "farmersdelight:honey_cookie"
+    },
+    "title": {
+      "text": "It's a metaphor for gender euphoria"
+    },
+    "description": {
+      "text": "Be trans and eat a Farmer's Delight sweet"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "ate_sweets": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "#farmersdelight:sweets"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "loot": [
+      "girltime:first_sweets_decree"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "parent": "girltime:root",
+  "display": {
+    "icon": {
+      "id": "farmersdelight:cabbage_roll"
+    },
+    "title": {
+      "text": "Trans Day of Having a Nice Snack"
+    },
+    "description": {
+      "text": "Be trans and eat a snack from Farmer's Delight"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": true
+  },
+  "criteria": {
+    "ate_snacks": {
+      "trigger": "minecraft:consume_item",
+      "conditions": {
+        "item": {
+          "items": "#farmersdelight:snacks"
+        }
+      }
+    }
+  },
+  "rewards": {
+    "loot": [
+      "girltime:first_snacks_decree"
+    ]
+  }
+}

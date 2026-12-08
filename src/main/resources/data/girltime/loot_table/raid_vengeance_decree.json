@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:advancement_reward",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "bountiful:decree",
+          "functions": [
+            {
+              "function": "minecraft:set_components",
+              "components": {
+                "bountiful:decree_data": {
+                  "ids": [
+                    "vengeance"
+                  ],
+                  "rank": 1
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
