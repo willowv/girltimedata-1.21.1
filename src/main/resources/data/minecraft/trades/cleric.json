@@ -110,9 +110,9 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:splash_potion",
+                                "name": "minecraft:potion",
                                 "functions": [
-                                    { "function": "minecraft:set_potion", "id": "girltimedata:glowing" },
+                                    { "function": "minecraft:set_potion", "id": "minecraft:water_breathing" },
                                     { "function": "minecraft:set_count", "count": 3 }
                                 ]
                             },
@@ -120,7 +120,7 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 9 }
+                                    { "function": "minecraft:set_count", "count": 48 }
                                 ]
                             },
                             "trader_experience": 30,
