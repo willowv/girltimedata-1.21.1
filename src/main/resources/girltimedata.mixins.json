@@ -13,6 +13,9 @@
     "BiomeFacingStructureAccessor",
     "StructureStartPlantCleanupMixin",
     "ShieldEnchantabilityMixin",
+    "MerchantContainerExchangeMixin",
+    "MerchantResultSlotExchangeMixin",
+    "MerchantMenuExchangeMixin",
   ],
   "injectors": {
     "defaultRequire": 1
