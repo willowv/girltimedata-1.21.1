@@ -1,0 +1,13 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#minecraft:is_overworld",
+      { "type": "neoforge:not", "value": "#girltimedata:allows_surface_lava" },
+      { "type": "neoforge:not", "value": "minecraft:deep_dark" }
+    ]
+  },
+  "features": "girltimedata:spring_lava_underground",
+  "step": "fluid_springs"
+}

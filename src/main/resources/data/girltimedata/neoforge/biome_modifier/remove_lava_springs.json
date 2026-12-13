@@ -1,0 +1,12 @@
+{
+  "type": "neoforge:remove_features",
+  "biomes": {
+    "type": "neoforge:and",
+    "values": [
+      "#minecraft:is_overworld",
+      { "type": "neoforge:not", "value": "#girltimedata:allows_surface_lava" }
+    ]
+  },
+  "features": ["minecraft:spring_lava", "minecraft:spring_lava_frozen"],
+  "steps": "fluid_springs"
+}
