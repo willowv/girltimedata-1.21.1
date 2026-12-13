@@ -2,7 +2,7 @@
     "description": {
         "translate": "enchantment.girltimedata.carried_cover"
     },
-    "supported_items": "#shieldexp:shields",
+    "supported_items": "#girltimedata:can_have_carried_cover",
     "weight": 2,
     "max_level": 1,
     "min_cost": {
@@ -15,6 +15,7 @@
     },
     "anvil_cost": 4,
     "slots": [
+        "mainhand",
         "offhand"
     ],
     "effects": {

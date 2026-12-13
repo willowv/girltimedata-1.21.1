@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "#shieldexp:shields",
+    "#basicweapons:tools/glaives",
+    "#basicweapons:tools/quarterstaves",
+    "#basicweapons:tools/spears"
+  ]
+}
