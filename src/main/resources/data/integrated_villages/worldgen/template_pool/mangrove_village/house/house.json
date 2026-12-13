@@ -1,0 +1,96 @@
+{
+  "name": "integrated_villages:mangrove_village/house/house",
+  "fallback": "integrated_villages:mangrove_village/path/dock_end_house",
+  "elements": [
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mangrove_village/house/mangrove_village_armorer",
+        "processors": "integrated_villages:mangrove_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mangrove_village/house/mangrove_village_cartographer",
+        "processors": "integrated_villages:mangrove_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mangrove_village/house/mangrove_village_cleric",
+        "processors": "integrated_villages:mangrove_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mangrove_village/house/mangrove_village_farmer",
+        "processors": "integrated_villages:mangrove_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mangrove_village/house/mangrove_village_frog_temple",
+        "processors": "integrated_villages:mangrove_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mangrove_village/house/mangrove_village_fletcher",
+        "processors": "integrated_villages:mangrove_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mangrove_village/house/mangrove_village_frog_nursery",
+        "processors": "integrated_villages:mangrove_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mangrove_village/house/mangrove_village_librarian",
+        "processors": "integrated_villages:mangrove_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 3,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mangrove_village/house/mangrove_village_small_house",
+        "processors": "integrated_villages:mangrove_village_processor",
+        "projection": "rigid"
+      }
+    },
+    {
+      "weight": 2,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "integrated_villages:mangrove_village/house/mangrove_village_waystone_hut",
+        "processors": "integrated_villages:mangrove_village_processor",
+        "projection": "rigid"
+      }
+    }
+  ]
+}
