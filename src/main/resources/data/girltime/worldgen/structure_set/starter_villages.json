@@ -49,6 +49,10 @@
       "weight": 7000
     },
     {
+      "structure": "girltime:starter/castle_village",
+      "weight": 7000
+    },
+    {
       "structure": "girltime:starter/airship_village",
       "weight": 1
     }

@@ -185,9 +185,9 @@ side="BOTH"
 # Load after structure mods whose templates girltimedata overrides (rabbit item swaps, cleared hardcoded villager trades).
 [[dependencies."${mod_id}"]]
 modId="idas"
-type="optional"
-reason="girltimedata overrides structure templates from this mod; must load after it."
-versionRange="[0.0.0,)"
+type="required"
+reason="The starter castle village (girltime:starter/castle_village) uses IDAS castle pools and biome tags; girltimedata also overrides IDAS structure templates, so must load after it."
+versionRange="[1.14.0,)"
 ordering="AFTER"
 side="BOTH"
 [[dependencies."${mod_id}"]]

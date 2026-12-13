@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
+    "#idas:has_structure/castle_biomes",
     "#integrated_villages:has_structure/cabin_village_biomes",
     "#integrated_villages:has_structure/clockwork_village_biomes",
     "#integrated_villages:has_structure/kutcha_village_biomes",
