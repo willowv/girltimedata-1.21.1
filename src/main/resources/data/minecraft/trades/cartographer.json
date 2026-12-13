@@ -52,16 +52,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 12
+                    "count": 27
                   }
                 ]
               },
               "trader_experience": 5,
-              "price_multiplier": 0.03
+              "price_multiplier": 0.065
             },
             {
               "result": {
@@ -86,16 +86,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 12
+                    "count": 27
                   }
                 ]
               },
               "trader_experience": 5,
-              "price_multiplier": 0.03
+              "price_multiplier": 0.065
             },
             {
               "result": {
@@ -120,16 +120,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 12
+                    "count": 27
                   }
                 ]
               },
               "trader_experience": 5,
-              "price_multiplier": 0.03
+              "price_multiplier": 0.065
             },
             {
               "result": {
@@ -154,16 +154,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 12
+                    "count": 27
                   }
                 ]
               },
               "trader_experience": 5,
-              "price_multiplier": 0.03
+              "price_multiplier": 0.065
             },
             {
               "result": {
@@ -188,16 +188,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 12
+                    "count": 27
                   }
                 ]
               },
               "trader_experience": 5,
-              "price_multiplier": 0.03
+              "price_multiplier": 0.065
             },
             {
               "result": {
@@ -222,16 +222,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 12
+                    "count": 27
                   }
                 ]
               },
               "trader_experience": 5,
-              "price_multiplier": 0.03
+              "price_multiplier": 0.065
             }
           ]
         }
@@ -266,16 +266,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 13
+                    "count": 36
                   }
                 ]
               },
               "trader_experience": 30,
-              "price_multiplier": 0.03
+              "price_multiplier": 0.09
             },
             {
               "result": {
@@ -300,16 +300,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 13
+                    "count": 36
                   }
                 ]
               },
               "trader_experience": 30,
-              "price_multiplier": 0.03
+              "price_multiplier": 0.09
             },
             {
               "result": {
@@ -334,16 +334,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 13
+                    "count": 36
                   }
                 ]
               },
               "trader_experience": 30,
-              "price_multiplier": 0.03
+              "price_multiplier": 0.09
             },
             {
               "result": {
@@ -368,16 +368,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 13
+                    "count": 36
                   }
                 ]
               },
               "trader_experience": 30,
-              "price_multiplier": 0.03
+              "price_multiplier": 0.09
             },
             {
               "result": {
@@ -402,16 +402,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 13
+                    "count": 36
                   }
                 ]
               },
               "trader_experience": 30,
-              "price_multiplier": 0.03
+              "price_multiplier": 0.09
             },
             {
               "result": {
@@ -436,16 +436,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 13
+                    "count": 36
                   }
                 ]
               },
               "trader_experience": 30,
-              "price_multiplier": 0.03
+              "price_multiplier": 0.09
             }
           ]
         }
@@ -480,16 +480,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 14
+                    "count": 45
                   }
                 ]
               },
               "trader_experience": 40,
-              "price_multiplier": 0.035
+              "price_multiplier": 0.11
             },
             {
               "result": {
@@ -514,16 +514,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 14
+                    "count": 45
                   }
                 ]
               },
               "trader_experience": 40,
-              "price_multiplier": 0.035
+              "price_multiplier": 0.11
             },
             {
               "result": {
@@ -548,16 +548,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 14
+                    "count": 45
                   }
                 ]
               },
               "trader_experience": 40,
-              "price_multiplier": 0.035
+              "price_multiplier": 0.11
             },
             {
               "result": {
@@ -582,16 +582,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 14
+                    "count": 45
                   }
                 ]
               },
               "trader_experience": 40,
-              "price_multiplier": 0.035
+              "price_multiplier": 0.11
             },
             {
               "result": {
@@ -616,16 +616,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 14
+                    "count": 45
                   }
                 ]
               },
               "trader_experience": 40,
-              "price_multiplier": 0.035
+              "price_multiplier": 0.11
             },
             {
               "result": {
@@ -650,16 +650,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 14
+                    "count": 45
                   }
                 ]
               },
               "trader_experience": 40,
-              "price_multiplier": 0.035
+              "price_multiplier": 0.11
             }
           ]
         }
@@ -694,16 +694,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 15
+                    "count": 54
                   }
                 ]
               },
               "trader_experience": 50,
-              "price_multiplier": 0.035
+              "price_multiplier": 0.135
             },
             {
               "result": {
@@ -728,16 +728,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 15
+                    "count": 54
                   }
                 ]
               },
               "trader_experience": 50,
-              "price_multiplier": 0.035
+              "price_multiplier": 0.135
             },
             {
               "result": {
@@ -762,16 +762,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 15
+                    "count": 54
                   }
                 ]
               },
               "trader_experience": 50,
-              "price_multiplier": 0.035
+              "price_multiplier": 0.135
             },
             {
               "result": {
@@ -796,16 +796,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 15
+                    "count": 54
                   }
                 ]
               },
               "trader_experience": 50,
-              "price_multiplier": 0.035
+              "price_multiplier": 0.135
             },
             {
               "result": {
@@ -830,16 +830,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 15
+                    "count": 54
                   }
                 ]
               },
               "trader_experience": 50,
-              "price_multiplier": 0.035
+              "price_multiplier": 0.135
             },
             {
               "result": {
@@ -864,16 +864,16 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 15
+                    "count": 54
                   }
                 ]
               },
               "trader_experience": 50,
-              "price_multiplier": 0.035
+              "price_multiplier": 0.135
             }
           ]
         }
@@ -908,15 +908,15 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 16
+                    "count": 63
                   }
                 ]
               },
-              "price_multiplier": 0.04
+              "price_multiplier": 0.155
             },
             {
               "result": {
@@ -941,15 +941,15 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 16
+                    "count": 63
                   }
                 ]
               },
-              "price_multiplier": 0.04
+              "price_multiplier": 0.155
             },
             {
               "result": {
@@ -974,15 +974,15 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 16
+                    "count": 63
                   }
                 ]
               },
-              "price_multiplier": 0.04
+              "price_multiplier": 0.155
             },
             {
               "result": {
@@ -1007,15 +1007,15 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 16
+                    "count": 63
                   }
                 ]
               },
-              "price_multiplier": 0.04
+              "price_multiplier": 0.155
             },
             {
               "result": {
@@ -1040,15 +1040,15 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 16
+                    "count": 63
                   }
                 ]
               },
-              "price_multiplier": 0.04
+              "price_multiplier": 0.155
             },
             {
               "result": {
@@ -1073,15 +1073,15 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 16
+                    "count": 63
                   }
                 ]
               },
-              "price_multiplier": 0.04
+              "price_multiplier": 0.155
             }
           ]
         },
@@ -1130,11 +1130,11 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 23
+                    "count": 10
                   }
                 ]
               },
-              "price_multiplier": 0.055
+              "price_multiplier": 0.025
             }
           ]
         }

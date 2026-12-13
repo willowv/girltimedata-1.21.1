@@ -119,12 +119,12 @@
                                 "functions": [
                                     {
                                         "function": "minecraft:set_count",
-                                        "count": 16
+                                        "count": 8
                                     }
                                 ]
                             },
                             "trader_experience": 60,
-                            "price_multiplier": 0.04
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
@@ -150,12 +150,12 @@
                                 "functions": [
                                     {
                                         "function": "minecraft:set_count",
-                                        "count": 16
+                                        "count": 8
                                     }
                                 ]
                             },
                             "trader_experience": 60,
-                            "price_multiplier": 0.04
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
@@ -181,12 +181,12 @@
                                 "functions": [
                                     {
                                         "function": "minecraft:set_count",
-                                        "count": 16
+                                        "count": 8
                                     }
                                 ]
                             },
                             "trader_experience": 60,
-                            "price_multiplier": 0.04
+                            "price_multiplier": 0.02
                         }
                     ]
                 },
@@ -204,12 +204,12 @@
                                 "functions": [
                                     {
                                         "function": "minecraft:set_count",
-                                        "count": 27
+                                        "count": 18
                                     }
                                 ]
                             },
                             "trader_experience": 30,
-                            "price_multiplier": 0.065
+                            "price_multiplier": 0.045
                         }
                     ]
                 }
@@ -245,12 +245,12 @@
                                 "functions": [
                                     {
                                         "function": "minecraft:set_count",
-                                        "count": 32
+                                        "count": 16
                                     }
                                 ]
                             },
                             "trader_experience": 80,
-                            "price_multiplier": 0.08
+                            "price_multiplier": 0.04
                         },
                         {
                             "result": {
@@ -276,12 +276,12 @@
                                 "functions": [
                                     {
                                         "function": "minecraft:set_count",
-                                        "count": 32
+                                        "count": 16
                                     }
                                 ]
                             },
                             "trader_experience": 80,
-                            "price_multiplier": 0.08
+                            "price_multiplier": 0.04
                         }
                     ]
                 },
@@ -299,12 +299,12 @@
                                 "functions": [
                                     {
                                         "function": "minecraft:set_count",
-                                        "count": 36
+                                        "count": 27
                                     }
                                 ]
                             },
                             "trader_experience": 40,
-                            "price_multiplier": 0.09
+                            "price_multiplier": 0.065
                         }
                     ]
                 }
@@ -340,12 +340,12 @@
                                 "functions": [
                                     {
                                         "function": "minecraft:set_count",
-                                        "count": 48
+                                        "count": 24
                                     }
                                 ]
                             },
                             "trader_experience": 100,
-                            "price_multiplier": 0.12
+                            "price_multiplier": 0.06
                         },
                         {
                             "result": {
@@ -371,12 +371,12 @@
                                 "functions": [
                                     {
                                         "function": "minecraft:set_count",
-                                        "count": 48
+                                        "count": 24
                                     }
                                 ]
                             },
                             "trader_experience": 100,
-                            "price_multiplier": 0.12
+                            "price_multiplier": 0.06
                         }
                     ]
                 },
@@ -394,12 +394,12 @@
                                 "functions": [
                                     {
                                         "function": "minecraft:set_count",
-                                        "count": 45
+                                        "count": 36
                                     }
                                 ]
                             },
                             "trader_experience": 50,
-                            "price_multiplier": 0.11
+                            "price_multiplier": 0.09
                         }
                     ]
                 }
@@ -435,11 +435,11 @@
                                 "functions": [
                                     {
                                         "function": "minecraft:set_count",
-                                        "count": 64
+                                        "count": 32
                                     }
                                 ]
                             },
-                            "price_multiplier": 0.16
+                            "price_multiplier": 0.08
                         },
                         {
                             "result": {
@@ -465,11 +465,11 @@
                                 "functions": [
                                     {
                                         "function": "minecraft:set_count",
-                                        "count": 64
+                                        "count": 32
                                     }
                                 ]
                             },
-                            "price_multiplier": 0.16
+                            "price_multiplier": 0.08
                         },
                         {
                             "result": {
@@ -495,11 +495,11 @@
                                 "functions": [
                                     {
                                         "function": "minecraft:set_count",
-                                        "count": 64
+                                        "count": 32
                                     }
                                 ]
                             },
-                            "price_multiplier": 0.16
+                            "price_multiplier": 0.08
                         }
                     ]
                 }

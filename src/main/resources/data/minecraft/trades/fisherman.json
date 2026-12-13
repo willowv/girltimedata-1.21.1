@@ -254,10 +254,10 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:emerald",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 20 }
+                                    { "function": "minecraft:set_count", "count": 9 }
                                 ]
                             },
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.02
                         }
                     ]
                 }
