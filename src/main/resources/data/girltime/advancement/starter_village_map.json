@@ -11,11 +11,11 @@
       "text": "Hey! There's a Map in Here!"
     },
     "description": {
-      "text": "Reading was finally worth it!"
+      "text": "Be trans and read a book"
     },
     "frame": "task",
     "show_toast": true,
-    "announce_to_chat": false,
+    "announce_to_chat": true,
     "hidden": true
   },
   "criteria": {

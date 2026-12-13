@@ -8,11 +8,11 @@
       "text": "It was a metaphor for dysphoria"
     },
     "description": {
-      "text": "Return to the Overworld after defeating the Ender Dragon"
+      "text": "Be trans and return to the Overworld after defeating the Ender Dragon"
     },
     "frame": "goal",
     "show_toast": true,
-    "announce_to_chat": false,
+    "announce_to_chat": true,
     "hidden": true
   },
   "criteria": {

@@ -4,15 +4,15 @@
       "id": "minecraft:pink_petals"
     },
     "title": {
-      "text": "Girl Time"
+      "text": "Welcome to Girl Time!"
     },
     "description": {
-      "text": "Hey there hi welcome to my modpack! :3~ Willow"
+      "text": "Be trans and play this modpack (thank you!!!)"
     },
     "background": "minecraft:textures/block/pink_glazed_terracotta.png",
     "frame": "task",
-    "show_toast": false,
-    "announce_to_chat": false,
+    "show_toast": true,
+    "announce_to_chat": true,
     "hidden": false
   },
   "criteria": {

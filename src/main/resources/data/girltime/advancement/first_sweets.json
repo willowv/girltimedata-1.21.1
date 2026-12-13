@@ -5,14 +5,14 @@
       "id": "farmersdelight:honey_cookie"
     },
     "title": {
-      "text": "It's a metaphor for gender euphoria"
+      "text": "Cookies Accepted"
     },
     "description": {
-      "text": "Be trans and eat a Farmer's Delight sweet"
+      "text": "Be trans and eat a cookie"
     },
     "frame": "task",
     "show_toast": true,
-    "announce_to_chat": false,
+    "announce_to_chat": true,
     "hidden": true
   },
   "criteria": {
@@ -20,7 +20,7 @@
       "trigger": "minecraft:consume_item",
       "conditions": {
         "item": {
-          "items": "#farmersdelight:sweets"
+          "items": "#c:foods/cookie"
         }
       }
     }
