@@ -1,0 +1,37 @@
+{
+  "replace": false,
+  "anvil_cost": 1,
+  "description": {
+    "translate": "enchantment.minecraft.might"
+  },
+  "effects": {
+    "minecraft:attributes": [
+      {
+        "id": "sharpness",
+        "attribute": "puffish_attributes:melee_damage",
+        "operation": "add_multiplied_base",
+        "amount": {
+          "type": "minecraft:linear",
+          "base": 0.125,
+          "per_level_above_first": 0.0625
+        }
+      }
+    ]
+  },
+  "exclusive_set": "#minecraft:exclusive_set/damage",
+  "max_cost": {
+    "base": 21,
+    "per_level_above_first": 11
+  },
+  "max_level": 5,
+  "min_cost": {
+    "base": 1,
+    "per_level_above_first": 11
+  },
+  "primary_items": "#basicweapons:enchantable/might",
+  "slots": [
+    "mainhand"
+  ],
+  "supported_items": "#basicweapons:enchantable/might",
+  "weight": 10
+}
