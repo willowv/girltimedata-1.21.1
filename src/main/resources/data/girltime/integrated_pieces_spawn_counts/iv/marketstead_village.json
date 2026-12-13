@@ -13,11 +13,11 @@
     },
     {
       "nbt_piece_name": "integrated_villages:marketstead_village/mobs/marketstead_village_villager",
-      "never_spawn_more_than_this_many": 8
+      "never_spawn_more_than_this_many": 16
     },
     {
       "nbt_piece_name": "integrated_villages:marketstead_village/mobs/marketstead_village_villager_baby",
-      "never_spawn_more_than_this_many": 2
+      "never_spawn_more_than_this_many": 4
     },
     {
       "nbt_piece_name": "integrated_villages:marketstead_village/house/marketstead_village_basichouse1",

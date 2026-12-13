@@ -25,7 +25,7 @@
     },
     {
       "nbt_piece_name": "integrated_villages:pirate_village/mobs/pirate_village_villager",
-      "never_spawn_more_than_this_many": 8
+      "never_spawn_more_than_this_many": 16
     },
     {
       "nbt_piece_name": "integrated_villages:pirate_village/house/pirate_village_basichouse1",

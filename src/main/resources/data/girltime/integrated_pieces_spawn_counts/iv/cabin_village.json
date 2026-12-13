@@ -23,11 +23,11 @@
     },
     {
       "nbt_piece_name": "integrated_villages:cabin_village/mobs/cabin_village_villager",
-      "never_spawn_more_than_this_many": 8
+      "never_spawn_more_than_this_many": 16
     },
     {
       "nbt_piece_name": "integrated_villages:cabin_village/mobs/cabin_village_villager_baby",
-      "never_spawn_more_than_this_many": 2
+      "never_spawn_more_than_this_many": 4
     },
     {
       "nbt_piece_name": "integrated_villages:cabin_village/house/cabin_village_armorer",

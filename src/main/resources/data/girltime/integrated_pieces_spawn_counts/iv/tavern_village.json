@@ -21,7 +21,7 @@
     },
     {
       "nbt_piece_name": "integrated_villages:tavern_village/mobs/tavern_village_villager",
-      "never_spawn_more_than_this_many": 8
+      "never_spawn_more_than_this_many": 16
     },
     {
       "nbt_piece_name": "integrated_villages:tavern_village/house/tavern_village_basichouse1",

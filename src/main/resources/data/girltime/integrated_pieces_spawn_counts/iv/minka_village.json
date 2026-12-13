@@ -8,11 +8,11 @@
     },
     {
       "nbt_piece_name": "integrated_villages:minka_village/mobs/minka_village_villager",
-      "never_spawn_more_than_this_many": 8
+      "never_spawn_more_than_this_many": 16
     },
     {
       "nbt_piece_name": "integrated_villages:minka_village/mobs/minka_village_villager_baby",
-      "never_spawn_more_than_this_many": 2
+      "never_spawn_more_than_this_many": 4
     },
     {
       "nbt_piece_name": "integrated_villages:oasis_village/mobs/oasis_village_villager",

@@ -8,19 +8,11 @@
     },
     {
       "nbt_piece_name": "integrated_villages:mossy_mounds/mobs/mossy_mounds_villager",
-      "never_spawn_more_than_this_many": 8
+      "never_spawn_more_than_this_many": 16
     },
     {
       "nbt_piece_name": "integrated_villages:mossy_mounds/mobs/mossy_mounds_villager_baby",
-      "never_spawn_more_than_this_many": 2
-    },
-    {
-      "nbt_piece_name": "integrated_villages:mossy_mounds/mobs/mossy_mounds_villager_nitwit",
-      "never_spawn_more_than_this_many": 0
-    },
-    {
-      "nbt_piece_name": "integrated_villages:mossy_mounds/mobs/mossy_mounds_villager_guard",
-      "never_spawn_more_than_this_many": 0
+      "never_spawn_more_than_this_many": 4
     },
     {
       "nbt_piece_name": "integrated_villages:mossy_mounds/house/mossy_mounds_basichouse1",

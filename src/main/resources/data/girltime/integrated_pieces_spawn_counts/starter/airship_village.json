@@ -2,14 +2,6 @@
   "target_structure": "girltime:starter/airship_village",
   "pieces_spawn_counts": [
     {
-      "nbt_piece_name": "integrated_villages:airship_village/mobs/airship_village_villager",
-      "never_spawn_more_than_this_many": 8
-    },
-    {
-      "nbt_piece_name": "integrated_villages:airship_village/mobs/airship_village_villager_baby",
-      "never_spawn_more_than_this_many": 2
-    },
-    {
       "nbt_piece_name": "integrated_villages:airship_village/mobs/airship_village_villager_nitwit",
       "never_spawn_more_than_this_many": 0
     },
