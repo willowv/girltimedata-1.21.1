@@ -24,10 +24,10 @@
                 "attribute": "puffish_attributes:stamina",
                 "amount": {
                     "type": "minecraft:linear",
-                    "base": 0.25,
-                    "per_level_above_first": 0.25
+                    "base": 0.17,
+                    "per_level_above_first": 0.17
                 },
-                "operation": "add_value"
+                "operation": "add_multiplied_base"
             }
         ]
     }
