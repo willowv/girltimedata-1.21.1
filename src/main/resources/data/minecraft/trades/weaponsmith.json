@@ -4,7 +4,7 @@
             "total_exp_required": 0,
             "groups": [
                 {
-                    "num_to_select": 1,
+                    "num_to_select": 2,
                     "trades": [
                         {
                             "result": {
@@ -20,6 +20,24 @@
                             },
                             "trader_experience": 30,
                             "price_multiplier": 0.005
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "dummmmmmy:target_dummy",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 36 }
+                                ]
+                            },
+                            "trader_experience": 10,
+                            "price_multiplier": 0.09
                         }
                     ]
                 },

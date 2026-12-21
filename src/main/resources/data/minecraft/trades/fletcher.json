@@ -42,7 +42,7 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:crossbow",
+                                "name": "dummmmmmy:target_dummy",
                                 "functions": [
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/fletcher" }
                                 ]
@@ -51,11 +51,11 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 27 }
+                                    { "function": "minecraft:set_count", "count": 36 }
                                 ]
                             },
-                            "trader_experience": 5,
-                            "price_multiplier": 0.065
+                            "trader_experience": 10,
+                            "price_multiplier": 0.09
                         }
                     ]
                 },

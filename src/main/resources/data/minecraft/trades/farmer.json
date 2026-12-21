@@ -20,34 +20,31 @@
                             },
                             "trader_experience": 30,
                             "price_multiplier": 0.005
-                        }
-                    ]
-                },
-                {
-                    "num_to_select": 2,
-                    "trades": [
+                        },
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:bread"
+                                "name": "sereneseasons:calendar"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 9 }
+                                    { "function": "minecraft:set_count", "count": 18 }
                                 ]
                             },
                             "trader_experience": 10,
-                            "price_multiplier": 0.02
-                        },
+                            "price_multiplier": 0.045
+                        }
+                    ]
+                },
+                {
+                    "num_to_select": 1,
+                    "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:cookie",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 3 }
-                                ]
+                                "name": "minecraft:bread"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -92,7 +89,7 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "farmersdelight:cooked_rice"
+                                "name": "farmersdelight:cabbage_rolls"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -112,12 +109,12 @@
             "total_exp_required": 10,
             "groups": [
                 {
-                    "num_to_select": 2,
+                    "num_to_select": 1,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "farmersdelight:dumplings",
+                                "name": "farmersdelight:cooked_rice",
                                 "functions": [
                                     { "function": "minecraft:set_count", "count": 2 }
                                 ]
@@ -135,7 +132,7 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "farmersdelight:egg_sandwich"
+                                "name": "farmersdelight:mixed_salad"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -150,7 +147,37 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "farmersdelight:cabbage_rolls"
+                                "name": "minecraft:mushroom_stew"
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 60,
+                            "price_multiplier": 0.045
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:fruit_salad"
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 18 }
+                                ]
+                            },
+                            "trader_experience": 60,
+                            "price_multiplier": 0.045
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "minecraft:beetroot_soup"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -170,12 +197,12 @@
             "total_exp_required": 70,
             "groups": [
                 {
-                    "num_to_select": 2,
+                    "num_to_select": 1,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "farmersdelight:mixed_salad"
+                                "name": "farmersdelight:dumplings"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -190,7 +217,52 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "farmersdelight:onion_soup"
+                                "name": "farmersdelight:bone_broth"
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 27 }
+                                ]
+                            },
+                            "trader_experience": 80,
+                            "price_multiplier": 0.065
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "farmersdelight:egg_sandwich"
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 27 }
+                                ]
+                            },
+                            "trader_experience": 80,
+                            "price_multiplier": 0.065
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "farmersdelight:mushroom_rice"
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 27 }
+                                ]
+                            },
+                            "trader_experience": 80,
+                            "price_multiplier": 0.065
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "farmersdelight:ratatouille"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -210,12 +282,12 @@
             "total_exp_required": 150,
             "groups": [
                 {
-                    "num_to_select": 2,
+                    "num_to_select": 1,
                     "trades": [
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "farmersdelight:vegetable_noodles"
+                                "name": "farmersdelight:vegetable_soup"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -230,17 +302,32 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "farmersdelight:apple_pie_slice"
+                                "name": "farmersdelight:fried_rice"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 18 }
+                                    { "function": "minecraft:set_count", "count": 36 }
                                 ]
                             },
-                            "trader_experience": 25,
-                            "price_multiplier": 0.045
+                            "trader_experience": 100,
+                            "price_multiplier": 0.09
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "farmersdelight:onion_soup"
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 36 }
+                                ]
+                            },
+                            "trader_experience": 100,
+                            "price_multiplier": 0.09
                         }
                     ]
                 }
@@ -255,16 +342,44 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "farmersdelight:stuffed_pumpkin_block"
+                                "name": "farmersdelight:stuffed_pumpkin"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:emerald",
+                                "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 9 }
+                                    { "function": "minecraft:set_count", "count": 45 }
                                 ]
                             },
-                            "price_multiplier": 0.02
+                            "price_multiplier": 0.11
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "farmersdelight:gleaming_salad"
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 45 }
+                                ]
+                            },
+                            "price_multiplier": 0.11
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
+                                "name": "farmersdelight:vegetable_noodles"
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 45 }
+                                ]
+                            },
+                            "price_multiplier": 0.11
                         }
                     ]
                 }

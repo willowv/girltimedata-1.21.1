@@ -4,7 +4,7 @@
       "total_exp_required": 0,
       "groups": [
         {
-          "num_to_select": 1,
+          "num_to_select": 2,
           "trades": [
             {
               "result": {
@@ -23,6 +23,24 @@
               },
               "trader_experience": 30,
               "price_multiplier": 0.005
+            },
+            {
+              "result": {
+                "type": "minecraft:item",
+                "name": "minecraft:spyglass"
+              },
+              "cost_a": {
+                "type": "minecraft:item",
+                "name": "more_nuggets:emerald_nugget",
+                "functions": [
+                  {
+                    "function": "minecraft:set_count",
+                    "count": 18
+                  }
+                ]
+              },
+              "trader_experience": 5,
+              "price_multiplier": 0.045
             }
           ]
         },
@@ -56,12 +74,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 27
+                    "count": 18
                   }
                 ]
               },
               "trader_experience": 5,
-              "price_multiplier": 0.065
+              "price_multiplier": 0.045
             },
             {
               "result": {
@@ -90,12 +108,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 27
+                    "count": 18
                   }
                 ]
               },
               "trader_experience": 5,
-              "price_multiplier": 0.065
+              "price_multiplier": 0.045
             },
             {
               "result": {
@@ -124,12 +142,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 27
+                    "count": 18
                   }
                 ]
               },
               "trader_experience": 5,
-              "price_multiplier": 0.065
+              "price_multiplier": 0.045
             },
             {
               "result": {
@@ -158,12 +176,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 27
+                    "count": 18
                   }
                 ]
               },
               "trader_experience": 5,
-              "price_multiplier": 0.065
+              "price_multiplier": 0.045
             },
             {
               "result": {
@@ -192,12 +210,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 27
+                    "count": 18
                   }
                 ]
               },
               "trader_experience": 5,
-              "price_multiplier": 0.065
+              "price_multiplier": 0.045
             },
             {
               "result": {
@@ -226,12 +244,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 27
+                    "count": 18
                   }
                 ]
               },
               "trader_experience": 5,
-              "price_multiplier": 0.065
+              "price_multiplier": 0.045
             }
           ]
         }
@@ -270,12 +288,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 36
+                    "count": 23
                   }
                 ]
               },
               "trader_experience": 30,
-              "price_multiplier": 0.09
+              "price_multiplier": 0.055
             },
             {
               "result": {
@@ -304,12 +322,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 36
+                    "count": 23
                   }
                 ]
               },
               "trader_experience": 30,
-              "price_multiplier": 0.09
+              "price_multiplier": 0.055
             },
             {
               "result": {
@@ -338,12 +356,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 36
+                    "count": 23
                   }
                 ]
               },
               "trader_experience": 30,
-              "price_multiplier": 0.09
+              "price_multiplier": 0.055
             },
             {
               "result": {
@@ -372,12 +390,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 36
+                    "count": 23
                   }
                 ]
               },
               "trader_experience": 30,
-              "price_multiplier": 0.09
+              "price_multiplier": 0.055
             },
             {
               "result": {
@@ -406,12 +424,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 36
+                    "count": 23
                   }
                 ]
               },
               "trader_experience": 30,
-              "price_multiplier": 0.09
+              "price_multiplier": 0.055
             },
             {
               "result": {
@@ -440,12 +458,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 36
+                    "count": 23
                   }
                 ]
               },
               "trader_experience": 30,
-              "price_multiplier": 0.09
+              "price_multiplier": 0.055
             }
           ]
         }
@@ -484,12 +502,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 45
+                    "count": 28
                   }
                 ]
               },
               "trader_experience": 40,
-              "price_multiplier": 0.11
+              "price_multiplier": 0.07
             },
             {
               "result": {
@@ -518,12 +536,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 45
+                    "count": 28
                   }
                 ]
               },
               "trader_experience": 40,
-              "price_multiplier": 0.11
+              "price_multiplier": 0.07
             },
             {
               "result": {
@@ -552,12 +570,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 45
+                    "count": 28
                   }
                 ]
               },
               "trader_experience": 40,
-              "price_multiplier": 0.11
+              "price_multiplier": 0.07
             },
             {
               "result": {
@@ -586,12 +604,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 45
+                    "count": 28
                   }
                 ]
               },
               "trader_experience": 40,
-              "price_multiplier": 0.11
+              "price_multiplier": 0.07
             },
             {
               "result": {
@@ -620,12 +638,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 45
+                    "count": 28
                   }
                 ]
               },
               "trader_experience": 40,
-              "price_multiplier": 0.11
+              "price_multiplier": 0.07
             },
             {
               "result": {
@@ -654,12 +672,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 45
+                    "count": 28
                   }
                 ]
               },
               "trader_experience": 40,
-              "price_multiplier": 0.11
+              "price_multiplier": 0.07
             }
           ]
         }
@@ -698,12 +716,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 54
+                    "count": 33
                   }
                 ]
               },
               "trader_experience": 50,
-              "price_multiplier": 0.135
+              "price_multiplier": 0.08
             },
             {
               "result": {
@@ -732,12 +750,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 54
+                    "count": 33
                   }
                 ]
               },
               "trader_experience": 50,
-              "price_multiplier": 0.135
+              "price_multiplier": 0.08
             },
             {
               "result": {
@@ -766,12 +784,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 54
+                    "count": 33
                   }
                 ]
               },
               "trader_experience": 50,
-              "price_multiplier": 0.135
+              "price_multiplier": 0.08
             },
             {
               "result": {
@@ -800,12 +818,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 54
+                    "count": 33
                   }
                 ]
               },
               "trader_experience": 50,
-              "price_multiplier": 0.135
+              "price_multiplier": 0.08
             },
             {
               "result": {
@@ -834,12 +852,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 54
+                    "count": 33
                   }
                 ]
               },
               "trader_experience": 50,
-              "price_multiplier": 0.135
+              "price_multiplier": 0.08
             },
             {
               "result": {
@@ -868,12 +886,12 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 54
+                    "count": 33
                   }
                 ]
               },
               "trader_experience": 50,
-              "price_multiplier": 0.135
+              "price_multiplier": 0.08
             }
           ]
         }
@@ -912,11 +930,11 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 63
+                    "count": 38
                   }
                 ]
               },
-              "price_multiplier": 0.155
+              "price_multiplier": 0.095
             },
             {
               "result": {
@@ -945,11 +963,11 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 63
+                    "count": 38
                   }
                 ]
               },
-              "price_multiplier": 0.155
+              "price_multiplier": 0.095
             },
             {
               "result": {
@@ -978,11 +996,11 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 63
+                    "count": 38
                   }
                 ]
               },
-              "price_multiplier": 0.155
+              "price_multiplier": 0.095
             },
             {
               "result": {
@@ -1011,11 +1029,11 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 63
+                    "count": 38
                   }
                 ]
               },
-              "price_multiplier": 0.155
+              "price_multiplier": 0.095
             },
             {
               "result": {
@@ -1044,11 +1062,11 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 63
+                    "count": 38
                   }
                 ]
               },
-              "price_multiplier": 0.155
+              "price_multiplier": 0.095
             },
             {
               "result": {
@@ -1077,11 +1095,11 @@
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 63
+                    "count": 38
                   }
                 ]
               },
-              "price_multiplier": 0.155
+              "price_multiplier": 0.095
             }
           ]
         },
@@ -1126,15 +1144,15 @@
               },
               "cost_a": {
                 "type": "minecraft:item",
-                "name": "minecraft:emerald",
+                "name": "more_nuggets:emerald_nugget",
                 "functions": [
                   {
                     "function": "minecraft:set_count",
-                    "count": 10
+                    "count": 54
                   }
                 ]
               },
-              "price_multiplier": 0.025
+              "price_multiplier": 0.135
             }
           ]
         }

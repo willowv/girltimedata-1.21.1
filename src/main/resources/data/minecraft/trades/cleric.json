@@ -93,7 +93,7 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:splash_potion",
                                 "functions": [
-                                    { "function": "minecraft:set_potion", "id": "apothic_attributes:fatigue" },
+                                    { "function": "minecraft:set_potion", "id": "minecraft:fire_resistance" },
                                     { "function": "minecraft:set_count", "count": 3 }
                                 ]
                             },
@@ -101,11 +101,11 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 18 }
+                                    { "function": "minecraft:set_count", "count": 48 }
                                 ]
                             },
                             "trader_experience": 30,
-                            "price_multiplier": 0.045
+                            "price_multiplier": 0.12
                         },
                         {
                             "result": {
@@ -139,7 +139,7 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:splash_potion",
+                                "name": "minecraft:potion",
                                 "functions": [
                                     { "function": "minecraft:set_potion", "id": "apothic_attributes:levitation" },
                                     { "function": "minecraft:set_count", "count": 3 }

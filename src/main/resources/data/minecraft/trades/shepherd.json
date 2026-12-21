@@ -406,23 +406,6 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "dummmmmmy:target_dummy",
-                                "functions": [
-                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/shepherd" }
-                                ]
-                            },
-                            "cost_a": {
-                                "type": "minecraft:item",
-                                "name": "more_nuggets:emerald_nugget",
-                                "functions": [
-                                    { "function": "minecraft:set_count", "count": 36 }
-                                ]
-                            },
-                            "price_multiplier": 0.09
-                        },
-                        {
-                            "result": {
-                                "type": "minecraft:item",
                                 "name": "naturescompass:naturescompass",
                                 "functions": [
                                     {
