@@ -103,8 +103,7 @@
                                     {
                                         "function": "minecraft:set_enchantments",
                                         "enchantments": {
-                                            "minecraft:efficiency": 5,
-                                            "girltimedata:fragility": 1
+                                            "minecraft:efficiency": 3
                                         }
                                     },
                                     {
@@ -134,8 +133,7 @@
                                     {
                                         "function": "minecraft:set_enchantments",
                                         "enchantments": {
-                                            "minecraft:depth_strider": 3,
-                                            "girltimedata:fragility": 1
+                                            "minecraft:depth_strider": 2
                                         }
                                     },
                                     {
@@ -165,8 +163,7 @@
                                     {
                                         "function": "minecraft:set_enchantments",
                                         "enchantments": {
-                                            "minecraft:respiration": 3,
-                                            "girltimedata:fragility": 1
+                                            "minecraft:respiration": 2
                                         }
                                     },
                                     {
@@ -229,8 +226,7 @@
                                     {
                                         "function": "minecraft:set_enchantments",
                                         "enchantments": {
-                                            "minecraft:infinity": 1,
-                                            "girltimedata:fragility": 1
+                                            "minecraft:infinity": 1
                                         }
                                     },
                                     {
@@ -260,8 +256,7 @@
                                     {
                                         "function": "minecraft:set_enchantments",
                                         "enchantments": {
-                                            "minecraft:power": 5,
-                                            "girltimedata:fragility": 1
+                                            "minecraft:power": 3
                                         }
                                     },
                                     {
@@ -324,8 +319,7 @@
                                     {
                                         "function": "minecraft:set_enchantments",
                                         "enchantments": {
-                                            "minecraft:sharpness": 5,
-                                            "girltimedata:fragility": 1
+                                            "minecraft:sharpness": 3
                                         }
                                     },
                                     {
@@ -355,8 +349,7 @@
                                     {
                                         "function": "minecraft:set_enchantments",
                                         "enchantments": {
-                                            "basicweapons:might": 5,
-                                            "girltimedata:fragility": 1
+                                            "basicweapons:might": 3
                                         }
                                     },
                                     {
@@ -419,8 +412,7 @@
                                     {
                                         "function": "minecraft:set_enchantments",
                                         "enchantments": {
-                                            "minecraft:protection": 4,
-                                            "girltimedata:fragility": 1
+                                            "minecraft:protection": 3
                                         }
                                     },
                                     {
@@ -449,8 +441,7 @@
                                     {
                                         "function": "minecraft:set_enchantments",
                                         "enchantments": {
-                                            "minecraft:fortune": 3,
-                                            "girltimedata:fragility": 1
+                                            "minecraft:fortune": 2
                                         }
                                     },
                                     {
@@ -479,8 +470,7 @@
                                     {
                                         "function": "minecraft:set_enchantments",
                                         "enchantments": {
-                                            "minecraft:looting": 3,
-                                            "girltimedata:fragility": 1
+                                            "minecraft:looting": 2
                                         }
                                     },
                                     {
