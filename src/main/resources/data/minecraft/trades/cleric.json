@@ -91,7 +91,7 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:splash_potion",
+                                "name": "minecraft:potion",
                                 "functions": [
                                     { "function": "minecraft:set_potion", "id": "minecraft:fire_resistance" },
                                     { "function": "minecraft:set_count", "count": 3 }
