@@ -26,8 +26,13 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:leather_helmet",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:projectile_protection": 4,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
@@ -46,8 +51,13 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:leather_chestplate",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:projectile_protection": 4,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
@@ -66,8 +76,14 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:leather_leggings",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:swift_sneak": 3,
+                                            "minecraft:projectile_protection": 4,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
@@ -86,8 +102,14 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:leather_boots",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:depth_strider": 3,
+                                            "minecraft:projectile_protection": 4,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
@@ -106,8 +128,13 @@
                                 "type": "minecraft:item",
                                 "name": "shieldexp:wooden_shield",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "girltimedata:barrier": 3,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
@@ -136,8 +163,15 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:golden_helmet",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:fire_protection": 4,
+                                            "minecraft:respiration": 3,
+                                            "minecraft:aqua_affinity": 1,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
@@ -156,8 +190,13 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:golden_chestplate",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:fire_protection": 4,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
@@ -176,8 +215,13 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:golden_leggings",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:fire_protection": 4,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
@@ -196,8 +240,15 @@
                                 "type": "minecraft:item",
                                 "name": "minecraft:golden_boots",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:fire_protection": 4,
+                                            "minecraft:feather_falling": 4,
+                                            "minecraft:depth_strider": 3,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
@@ -216,9 +267,12 @@
                                 "type": "minecraft:item",
                                 "name": "shieldexp:golden_shield",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "girltimedata:endurance": 3
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
                                 ]
                             },
@@ -226,11 +280,11 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 27 }
+                                    { "function": "minecraft:set_count", "count": 52 }
                                 ]
                             },
                             "trader_experience": 30,
-                            "price_multiplier": 0.065
+                            "price_multiplier": 0.03
                         }
                     ]
                 }

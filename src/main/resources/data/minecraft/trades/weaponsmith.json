@@ -49,8 +49,13 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:stone_dagger",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:bane_of_arthropods": 5,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
@@ -61,7 +66,7 @@
                                     { "function": "minecraft:set_count", "count": 25 }
                                 ]
                             },
-                            "trader_experience": 5,
+                            "trader_experience": 10,
                             "price_multiplier": 0.06
                         },
                         {
@@ -69,8 +74,13 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:stone_hammer",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:smite": 5,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
@@ -89,8 +99,13 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:stone_club",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:smite": 5,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
@@ -114,8 +129,13 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:stone_quarterstaff",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:smite": 5,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
@@ -134,8 +154,13 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:stone_spear",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:bane_of_arthropods": 5,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
@@ -154,8 +179,13 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:stone_glaive",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 21, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:bane_of_arthropods": 5,
+                                            "girltimedata:fragility": 1
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
@@ -184,9 +214,13 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:golden_dagger",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:bane_of_arthropods": 5,
+                                            "minecraft:looting": 3
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
@@ -194,20 +228,24 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 17 }
+                                    { "function": "minecraft:set_count", "count": 36 }
                                 ]
                             },
                             "trader_experience": 30,
-                            "price_multiplier": 0.04
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
                                 "name": "basicweapons:golden_hammer",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:smite": 5,
+                                            "minecraft:looting": 3
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
@@ -215,20 +253,24 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 21 }
+                                    { "function": "minecraft:set_count", "count": 44 }
                                 ]
                             },
                             "trader_experience": 60,
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.025
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
                                 "name": "basicweapons:golden_club",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:smite": 5,
+                                            "minecraft:looting": 3
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
@@ -236,11 +278,11 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 19 }
+                                    { "function": "minecraft:set_count", "count": 36 }
                                 ]
                             },
                             "trader_experience": 60,
-                            "price_multiplier": 0.045
+                            "price_multiplier": 0.02
                         }
                     ]
                 },
@@ -252,9 +294,13 @@
                                 "type": "minecraft:item",
                                 "name": "basicweapons:golden_quarterstaff",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:smite": 5,
+                                            "minecraft:looting": 3
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
@@ -262,20 +308,24 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 17 }
+                                    { "function": "minecraft:set_count", "count": 36 }
                                 ]
                             },
                             "trader_experience": 60,
-                            "price_multiplier": 0.04
+                            "price_multiplier": 0.02
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
                                 "name": "basicweapons:golden_spear",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:bane_of_arthropods": 5,
+                                            "minecraft:looting": 3
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
@@ -283,20 +333,24 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 15 }
+                                    { "function": "minecraft:set_count", "count": 28 }
                                 ]
                             },
                             "trader_experience": 60,
-                            "price_multiplier": 0.035
+                            "price_multiplier": 0.015
                         },
                         {
                             "result": {
                                 "type": "minecraft:item",
                                 "name": "basicweapons:golden_glaive",
                                 "functions": [
-                                    { "function":"minecraft:enchant_with_levels", "levels": 30, "options": "#minecraft:on_traded_equipment" },
-                                    { "function": "minecraft:set_components", "components": { "minecraft:max_damage": 64 } },
-                                    { "function": "minecraft:reference", "name": "girltimedata:villager_equipment" },
+                                    {
+                                        "function": "minecraft:set_enchantments",
+                                        "enchantments": {
+                                            "minecraft:bane_of_arthropods": 5,
+                                            "minecraft:looting": 3
+                                        }
+                                    },
                                     { "function": "minecraft:reference", "name": "girltimedata:sold_by/weaponsmith" }
                                 ]
                             },
@@ -304,11 +358,11 @@
                                 "type": "minecraft:item",
                                 "name": "more_nuggets:emerald_nugget",
                                 "functions": [
-                                    { "function": "minecraft:set_count", "count": 21 }
+                                    { "function": "minecraft:set_count", "count": 44 }
                                 ]
                             },
                             "trader_experience": 60,
-                            "price_multiplier": 0.05
+                            "price_multiplier": 0.025
                         }
                     ]
                 }
