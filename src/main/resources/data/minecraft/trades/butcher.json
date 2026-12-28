@@ -29,7 +29,7 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:cabbage_rolls"
+                                "name": "farmersdelight:cabbage_rolls"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -44,7 +44,7 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:egg_sandwich"
+                                "name": "farmersdelight:egg_sandwich"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -59,7 +59,7 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:dumplings"
+                                "name": "farmersdelight:dumplings"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
@@ -74,7 +74,7 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "farmersdelight:barbecue_on_a_stick"
+                                "name": "farmersdelight:barbecue_stick"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",

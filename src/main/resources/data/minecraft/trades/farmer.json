@@ -162,7 +162,7 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
-                                "name": "minecraft:fruit_salad"
+                                "name": "farmersdelight:fruit_salad"
                             },
                             "cost_a": {
                                 "type": "minecraft:item",
