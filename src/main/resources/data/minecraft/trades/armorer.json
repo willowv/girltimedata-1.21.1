@@ -4,7 +4,7 @@
             "total_exp_required": 0,
             "groups": [
                 {
-                    "num_to_select": 6,
+                    "num_to_select": 7,
                     "trades": [
                         {
                             "result": {
@@ -24,12 +24,31 @@
                         {
                             "result": {
                                 "type": "minecraft:item",
+                                "name": "minecraft:armor_stand",
+                                "functions": [
+                                    { "function": "minecraft:reference", "name": "girltimedata:sold_by/armorer" }
+                                ]
+                            },
+                            "cost_a": {
+                                "type": "minecraft:item",
+                                "name": "more_nuggets:emerald_nugget",
+                                "functions": [
+                                    { "function": "minecraft:set_count", "count": 9 }
+                                ]
+                            },
+                            "trader_experience": 10,
+                            "price_multiplier": 0.025
+                        },
+                        {
+                            "result": {
+                                "type": "minecraft:item",
                                 "name": "minecraft:leather_helmet",
                                 "functions": [
                                     {
                                         "function": "minecraft:set_enchantments",
                                         "enchantments": {
                                             "minecraft:projectile_protection": 4,
+                                            "soundattract:conceal": 1,
                                             "girltimedata:fragility": 1
                                         }
                                     },
@@ -55,6 +74,7 @@
                                         "function": "minecraft:set_enchantments",
                                         "enchantments": {
                                             "minecraft:projectile_protection": 4,
+                                            "soundattract:conceal": 1,
                                             "girltimedata:fragility": 1
                                         }
                                     },
@@ -81,6 +101,7 @@
                                         "enchantments": {
                                             "minecraft:swift_sneak": 3,
                                             "minecraft:projectile_protection": 4,
+                                            "soundattract:conceal": 1,
                                             "girltimedata:fragility": 1
                                         }
                                     },
@@ -105,8 +126,8 @@
                                     {
                                         "function": "minecraft:set_enchantments",
                                         "enchantments": {
-                                            "minecraft:depth_strider": 3,
                                             "minecraft:projectile_protection": 4,
+                                            "soundattract:conceal": 1,
                                             "girltimedata:fragility": 1
                                         }
                                     },

@@ -219,6 +219,11 @@ dependencies {
 
     implementation "maven.modrinth:JAn3TQr0:LyR7yBHS" // Item Tooltips
     implementation "maven.modrinth:9s6osm5g:hKRoaPL6" // Cloth Config dependency for Item Tooltips
+
+    localRuntime "maven.modrinth:zZluixcp:vp74dkVT" // Sound Attract, for Armorer trade enchantments
+
+    localRuntime "maven.modrinth:e0bNACJD:pHEgQQUE" // Serene Seasons, for Farmer trades
+    localRuntime "maven.modrinth:s3dmwKy5:S2TfWrZR" // GlitchCore dependency for Serene Seasons
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.
