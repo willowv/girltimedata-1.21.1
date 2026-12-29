@@ -388,3 +388,11 @@ reason="Ships recipe advancements; must load before girltimedata so its pack.mcm
 versionRange="[0.0.0,)"
 ordering="AFTER"
 side="BOTH"
+
+[[dependencies."${mod_id}"]]
+modId="item_tooltips"
+type="optional"
+reason="Allows custom global tooltips for modpack items."
+versionRange="[0.0.0,)"
+ordering="NONE"
+side="BOTH"

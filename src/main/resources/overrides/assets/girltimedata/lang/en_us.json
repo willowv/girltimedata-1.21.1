@@ -38,6 +38,10 @@
     "item.minecraft.splash_potion.effect.girltimedata.bleeding": "Splash Potion of Bleeding",
     "item.minecraft.lingering_potion.effect.girltimedata.bleeding": "Lingering Potion of Bleeding",
     "item.minecraft.tipped_arrow.effect.girltimedata.bleeding": "Barbed Arrow",
+
+    "block.supplementaries.pancake.desc": "§oI bet I could absolutely ruin a cassette player with this.§r",
+    "item.estrogen.estrogen_chip_cookie.desc": "§oI bet I could absolutely ruin a cassette player with this.§r",
+
     "effect.minecraft.blindness.desc": "Reduces detection radius, makes pathfinding more difficult, and disables ranged mobs. Also prevents players from sprinting or getting critical hits while affected.",
     "effect.minecraft.nausea.desc": "Wobbles and warps the screen. Reduces detection radius slightly and makes ranged mobs inaccurate. Players can disable the visual effects in accessibility settings.",
     "effect.apothic_attributes.knowledge.desc": "Increases experience gained.",
