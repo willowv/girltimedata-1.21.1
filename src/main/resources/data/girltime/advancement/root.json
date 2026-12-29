@@ -19,5 +19,10 @@
     "tick": {
       "trigger": "minecraft:tick"
     }
+  },
+  "rewards": {
+    "loot": [
+      "girltime:starter_book"
+    ]
   }
 }

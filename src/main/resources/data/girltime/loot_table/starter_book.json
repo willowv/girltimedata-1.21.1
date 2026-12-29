@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:advancement_reward",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "functions": [
+            {
+              "function": "minecraft:set_book_cover",
+              "author": "§d§kWillow§r",
+              "title": "Day 1"
+            },
+            {
+              "function": "minecraft:set_name",
+              "name": {
+                "translate": "item.girltime.starter_book.name"
+              }
+            },
+            {
+              "function": "minecraft:set_lore",
+              "mode": "append",
+              "lore": [
+                {
+                  "translate": "item.girltime.starter_book.lore",
+                  "color": "dark_gray",
+                  "italic": true
+                }
+              ]
+            },
+            {
+              "function": "minecraft:set_written_book_pages",
+              "pages": [
+                {"translate": "item.girltime.starter_book.page1" },
+                {"translate": "item.girltime.starter_book.page2" },
+                {"translate": "item.girltime.starter_book.page3" },
+                {"translate": "item.girltime.starter_book.page4" }
+              ],
+              "mode": "replace_all"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

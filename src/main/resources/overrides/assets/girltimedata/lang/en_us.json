@@ -42,6 +42,13 @@
     "block.supplementaries.pancake.desc": "§oI bet I could absolutely ruin a cassette player with this.§r",
     "item.estrogen.estrogen_chip_cookie.desc": "§oI bet I could absolutely ruin a cassette player with this.§r",
 
+    "item.girltime.starter_book.name": "Day 1",
+    "item.girltime.starter_book.lore": "Did I write this?",
+    "item.girltime.starter_book.page1": "Day 1\nI was able to stop the TERFs' dark ritual, but at what cost?\n\nI find myself waking in a strange world of blocks and magic.\n\nThere is no sexual dimorphism. If there is gender, the inhabitants of this world don't seem to",
+    "item.girltime.starter_book.page2": "express it in any particular ways.\n\nBut for me, the §4dysphoria§0 is creeping in. I need a source of medication, and I need it soon.\n\nI'm unsure how well my knowledge of chemistry will serve me in a world with presumably different",
+    "item.girltime.starter_book.page3": "rules. There's nothing for it but to try.\n\nFirst things first. I need to find a settlement and assess the resources available to me.\n\nIf I can find horses, they may be a good source of naturally occurring estrogen which I can leverage. ",
+    "item.girltime.starter_book.page4": "I'm sure this world has its own challenges I'll need to meet as well. I should gather what I can and prepare to survive whatever threats I might encounter.\n\nSigning off, §d§kWillow§r\n\n§o[There is a doodle of a cat with little hearts all around it.]",
+
     "effect.minecraft.blindness.desc": "Reduces detection radius, makes pathfinding more difficult, and disables ranged mobs. Also prevents players from sprinting or getting critical hits while affected.",
     "effect.minecraft.nausea.desc": "Wobbles and warps the screen. Reduces detection radius slightly and makes ranged mobs inaccurate. Players can disable the visual effects in accessibility settings.",
     "effect.apothic_attributes.knowledge.desc": "Increases experience gained.",
