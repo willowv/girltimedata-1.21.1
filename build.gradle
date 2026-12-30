@@ -224,6 +224,9 @@ dependencies {
 
     localRuntime "maven.modrinth:e0bNACJD:pHEgQQUE" // Serene Seasons, for Farmer trades
     localRuntime "maven.modrinth:s3dmwKy5:S2TfWrZR" // GlitchCore dependency for Serene Seasons
+
+    localRuntime "maven.modrinth:AlvqcCSq:gwKwDMsL" // Friends for Life, for tooltips
+    localRuntime "maven.modrinth:ccKDOlHs:wbdHEItB" // owo dependency for Friends for Life
 }
 
 // This block of code expands all declared replace properties in the specified resource targets.

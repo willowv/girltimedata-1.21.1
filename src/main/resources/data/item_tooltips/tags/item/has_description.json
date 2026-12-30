@@ -2,6 +2,22 @@
   "replace": true,
   "values": [
     "supplementaries:pancake",
-    "estrogen:estrogen_chip_cookie"
+    "estrogen:estrogen_chip_cookie",
+    "minecraft:goat_horn",
+    "quark:soul_bead",
+    "quark:glow_shroom",
+    "minecraft:ender_eye",
+    "farmersdelight:rope",
+    "quark:rope",
+    "supplementaries:rope",
+    "quark:grate",
+    "minecraft:scaffolding",
+    "minecraft:wooden_hoe",
+    "minecraft:golden_hoe",
+    "minecraft:iron_hoe",
+    "minecraft:diamond_hoe",
+    "minecraft:netherite_hoe",
+    "minecraft:map",
+    "minecraft:shulker_shell"
   ]
 }
