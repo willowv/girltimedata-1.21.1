@@ -15,3 +15,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - Quark soul bead, glow shroom, iron grate
   - Farmers Delight rope (renamed to "Straw Rope")
   - Modded vanilla items: Goat horn, Ender eye, scaffolding, hoes, and shulker shells
+
+### Fixed
+- Patched an NBT issue in IDAS Haunted Manor that prevented it from generating correctly
